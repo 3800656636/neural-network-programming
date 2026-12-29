@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>神经网络编程 · 实验室 | Neural Network Programming</title>
+<meta name="description" content="回放持物判断与抓取重试，比较冻结网络在不同场景中的行为，查阅论文的逐次实验数据。">
+<meta name="theme-color" content="#f7f8f4"><link rel="stylesheet" href="./style.css">
+</head><body>
+<header><div class="bar wrap"><a class="brand" href="#top"><svg width="34" height="34" viewBox="0 0 34 34" fill="none" aria-hidden="true"><rect width="34" height="34" rx="9" fill="#192b28"/><path d="M8 24V10l18 14V10" stroke="#c6f684" stroke-width="3"/><circle fill="white" cx="8" cy="24" r="2.6"/><circle fill="white" cx="26" cy="10" r="2.6"/></svg>Neural Network Programming</a>
+<nav><a href="#replay">动画回放</a><a href="#archive">实验数据</a><a href="https://github.com/3800656636/NFunc">NFunc ↗</a><a class="repo" href="https://github.com/3800656636/neural-network-programming">GitHub ↗</a></nav></div></header>
+<main id="top" class="wrap">
+<section id="replay">
+<div class="intro"><div><div class="eyebrow"><b></b> RESEARCH EXPLORER &nbsp; / &nbsp; 02</div><h1>神经网络编程</h1><h2>跨越架构与模态边界</h2></div>
+<p>从训练完成的网络里提取一个判断，将它写进程序。机械臂第一次抓空后，能否发现失败，再试一次？</p></div>
+<div class="stage">
+<div class="player">
+<div class="phead"><span><i></i> LIBERO <span id="platform"></span>　仿真回放</span><span id="shot" aria-live="polite"></span></div>
+<div class="screens"><figure><img id="left" alt="左侧仿真回放" src="frames/call_69230_1_1-0.jpg"><figcaption id="label0"></figcaption></figure><figure><img id="right" alt="右侧仿真回放" src="frames/call_69230_1_0-0.jpg"><figcaption id="label1"></figcaption></figure></div>
+<div class="controls"><button id="play" title="播放或暂停" aria-label="播放或暂停">Ⅱ</button><input type="range" id="time" min="0" max="417" value="0" aria-label="仿真步数"><span id="tick"></span><button id="speed" aria-label="切换播放速度">1×</button></div>
+</div>
+<div class="notes">
+<div class="navshot"><span>实验回放 &nbsp; <strong id="counter"></strong></span><div><button id="prev" aria-label="上一段">←</button><button id="next" aria-label="下一段">→</button></div></div>
+<h3 id="scene"></h3><p id="desc"></p><pre id="snippet"></pre>
+<div class="result" id="result"></div><button class="jump" id="toData">查看逐次记录　↓</button>
+</div></div>
+<div id="strip"></div>
+<p class="fine">按记录中的动作序列在 LIBERO 中重新渲染。拖动进度条可按仿真步数对照，两条轨迹中的较短一条会停在末帧。画面按采样步更新，播放速度不代表实际用时。回放为选例，完整成败记录可在下方查询。</p>
+</section>
+<section id="archive"><div class="eyebrow"><b></b> EXPERIMENT ARCHIVE</div><div class="titleRow"><h2>逐次实验记录</h2><span id="count"></span></div>
+<div id="sets"></div><div class="analysis"><div><h3 id="chartTitle"></h3><p id="detail"></p><a id="source">原始数据 ↗</a></div><div id="chart"></div></div>
+<div class="tools"><label><span>分组</span><select id="group"></select></label><label><span>条件</span><select id="condition"></select></label><input id="search" type="search" placeholder="搜索编号或关键词" aria-label="搜索编号或关键词"><button id="csv">下载 CSV ↓</button></div>
+<div class="scroll"><table><thead id="th"></thead><tbody id="tb"></tbody></table></div>
+<div class="pager"><span id="pageInfo"></span><div><button id="back">上一页</button><button id="more">下一页</button></div></div>
+</section>
+<footer><span>Neural Network Programming &nbsp; / &nbsp; MIT</span><a href="https://github.com/3800656636/neural-network-programming/releases/tag/paper-v2">权重与复现材料 ↗</a><a href="#top">回到顶部 ↑</a></footer></main>
+<script src="frames.js"></script><script src="data.js"></script><script src="app.js"></script></body></html>
