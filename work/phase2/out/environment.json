@@ -1,0 +1,9 @@
+{
+  "gpu": "name\nNVIDIA GeForce RTX 4090 D",
+  "python": "3.12.3 | packaged by Anaconda, Inc. | (main, May  6 2024, 19:46:43) [GCC 11.2.0]",
+  "torch": "2.8.0+cu128",
+  "numpy": "1.26.4",
+  "dino": "1566d50496f27f52f07fea6094fa29b2fdd6fae89da65bdd3ebc3b24ef6b7eb7",
+  "lexicon": "53aa51172d142c89d9012cce15ae4d6cc0ca6895895114379cacb4fab128d9db",
+  "time": "2026-12-29 10:37:28 CST"
+}

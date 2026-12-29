@@ -1,0 +1,400 @@
+{
+  "weights": "a031ad49f1ad71378d41a5c4f86bc02f6750ae589530535d52625ab7c05a8565",
+  "device": "NVIDIA GeForce RTX 4090",
+  "torch": "2.2.1+cu118",
+  "n": 496,
+  "source": "ca5d923c279d4458de2c6937aff90d56c1ef49cf0c55b8d1b06f8ed0e74e4a11",
+  "machine": "5f6cf6201b78ae9ca4f9458b16a70cad138807fea5cc5e2b470d715f2cc0fb32",
+  "tasks": [
+    "cup",
+    "stove",
+    "pan"
+  ],
+  "forecast": {
+    "full": {
+      "window_mse": 0.021846944466233253,
+      "vs_full_episode_paired": {
+        "delta": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "positive": 0,
+        "negative": 0,
+        "groups": 15
+      },
+      "by_task_mse": {
+        "cup": 0.02340676262974739,
+        "stove": 0.016110558062791824,
+        "pan": 0.02314496971666813
+      }
+    },
+    "no_competition": {
+      "window_mse": 0.021848104894161224,
+      "vs_full_episode_paired": {
+        "delta": 2.236185108924987e-06,
+        "ci95": [
+          -9.916295833756244e-07,
+          5.695776390144859e-06
+        ],
+        "positive": 10,
+        "negative": 5,
+        "groups": 15
+      },
+      "by_task_mse": {
+        "cup": 0.023412391543388367,
+        "stove": 0.016114886850118637,
+        "pan": 0.023141270503401756
+      }
+    },
+    "no_register_carry": {
+      "window_mse": 0.02755611203610897,
+      "vs_full_episode_paired": {
+        "delta": 0.005569883943728898,
+        "ci95": [
+          0.005240493711593576,
+          0.005891991880424914
+        ],
+        "positive": 15,
+        "negative": 0,
+        "groups": 15
+      },
+      "by_task_mse": {
+        "cup": 0.029063301160931587,
+        "stove": 0.021100569516420364,
+        "pan": 0.029209647327661514
+      }
+    },
+    "fixed_comparator": {
+      "window_mse": 0.02232952229678631,
+      "vs_full_episode_paired": {
+        "delta": 0.0004745923871198335,
+        "ci95": [
+          0.0004253325197376442,
+          0.0005240537463206754
+        ],
+        "positive": 15,
+        "negative": 0,
+        "groups": 15
+      },
+      "by_task_mse": {
+        "cup": 0.023847946897149086,
+        "stove": 0.01657179370522499,
+        "pan": 0.023669036105275154
+      }
+    },
+    "equal_comparator": {
+      "window_mse": 0.022108638659119606,
+      "vs_full_episode_paired": {
+        "delta": 0.00026473917613368674,
+        "ci95": [
+          0.0002241662803428413,
+          0.0003061228113081434
+        ],
+        "positive": 15,
+        "negative": 0,
+        "groups": 15
+      },
+      "by_task_mse": {
+        "cup": 0.023617036640644073,
+        "stove": 0.016405295580625534,
+        "pan": 0.023432152345776558
+      }
+    }
+  },
+  "archived_forecast": 0.02184777893126011,
+  "cup": {
+    "full": {
+      "mode_correct": 158,
+      "mode_delta": {
+        "delta": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "positive": 0,
+        "negative": 0,
+        "groups": 80
+      },
+      "gate_correct": 154,
+      "gate_flips": 0,
+      "mse": 0.03555235266685486
+    },
+    "no_competition": {
+      "mode_correct": 158,
+      "mode_delta": {
+        "delta": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "positive": 0,
+        "negative": 0,
+        "groups": 80
+      },
+      "gate_correct": 154,
+      "gate_flips": 0,
+      "mse": 0.03554733097553253
+    },
+    "no_register_carry": {
+      "mode_correct": 147,
+      "mode_delta": {
+        "delta": -0.06875,
+        "ci95": [
+          -0.1125,
+          -0.03125
+        ],
+        "positive": 0,
+        "negative": 10,
+        "groups": 80
+      },
+      "gate_correct": 120,
+      "gate_flips": 40,
+      "mse": 0.0446959026157856
+    },
+    "fixed_comparator": {
+      "mode_correct": 158,
+      "mode_delta": {
+        "delta": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "positive": 0,
+        "negative": 0,
+        "groups": 80
+      },
+      "gate_correct": null,
+      "gate_flips": null,
+      "mse": 0.03621832653880119
+    },
+    "equal_comparator": {
+      "mode_correct": 157,
+      "mode_delta": {
+        "delta": -0.00625,
+        "ci95": [
+          -0.01875,
+          0.0
+        ],
+        "positive": 0,
+        "negative": 1,
+        "groups": 80
+      },
+      "gate_correct": null,
+      "gate_flips": null,
+      "mse": 0.035903770476579666
+    },
+    "external": {
+      "mode_correct": 158,
+      "mode_delta": {
+        "delta": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "positive": 0,
+        "negative": 0,
+        "groups": 80
+      },
+      "gate_correct": 73,
+      "gate_flips": 87,
+      "mse": 0.03564439341425896
+    },
+    "inline": {
+      "mode_correct": 158,
+      "mode_delta": {
+        "delta": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "positive": 0,
+        "negative": 0,
+        "groups": 80
+      },
+      "gate_correct": 73,
+      "gate_flips": 87,
+      "mse": 0.03564439341425896
+    },
+    "wrong": {
+      "mode_correct": 158,
+      "mode_delta": {
+        "delta": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "positive": 0,
+        "negative": 0,
+        "groups": 80
+      },
+      "gate_correct": 154,
+      "gate_flips": 0,
+      "mse": 0.03555767610669136
+    },
+    "disabled": {
+      "mode_correct": 158,
+      "mode_delta": {
+        "delta": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "positive": 0,
+        "negative": 0,
+        "groups": 80
+      },
+      "gate_correct": 154,
+      "gate_flips": 0,
+      "mse": 0.03555235266685486
+    }
+  },
+  "pan": {
+    "full": {
+      "mode_correct": 68,
+      "mode_delta": {
+        "delta": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "positive": 0,
+        "negative": 0,
+        "groups": 80
+      },
+      "gate_correct": 69,
+      "gate_flips": 0,
+      "mse": 0.03276313468813896
+    },
+    "no_competition": {
+      "mode_correct": 68,
+      "mode_delta": {
+        "delta": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "positive": 0,
+        "negative": 0,
+        "groups": 80
+      },
+      "gate_correct": 69,
+      "gate_flips": 0,
+      "mse": 0.032735783606767654
+    },
+    "no_register_carry": {
+      "mode_correct": 65,
+      "mode_delta": {
+        "delta": -0.01875,
+        "ci95": [
+          -0.0625,
+          0.01875
+        ],
+        "positive": 4,
+        "negative": 7,
+        "groups": 80
+      },
+      "gate_correct": 65,
+      "gate_flips": 8,
+      "mse": 0.04003525897860527
+    },
+    "fixed_comparator": {
+      "mode_correct": 68,
+      "mode_delta": {
+        "delta": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "positive": 0,
+        "negative": 0,
+        "groups": 80
+      },
+      "gate_correct": null,
+      "gate_flips": null,
+      "mse": 0.033459000289440155
+    },
+    "equal_comparator": {
+      "mode_correct": 68,
+      "mode_delta": {
+        "delta": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "positive": 0,
+        "negative": 0,
+        "groups": 80
+      },
+      "gate_correct": null,
+      "gate_flips": null,
+      "mse": 0.03299832344055176
+    },
+    "external": {
+      "mode_correct": 69,
+      "mode_delta": {
+        "delta": 0.00625,
+        "ci95": [
+          0.0,
+          0.01875
+        ],
+        "positive": 1,
+        "negative": 0,
+        "groups": 80
+      },
+      "gate_correct": 66,
+      "gate_flips": 7,
+      "mse": 0.03275897353887558
+    },
+    "inline": {
+      "mode_correct": 69,
+      "mode_delta": {
+        "delta": 0.00625,
+        "ci95": [
+          0.0,
+          0.01875
+        ],
+        "positive": 1,
+        "negative": 0,
+        "groups": 80
+      },
+      "gate_correct": 66,
+      "gate_flips": 7,
+      "mse": 0.03275897353887558
+    },
+    "wrong": {
+      "mode_correct": 68,
+      "mode_delta": {
+        "delta": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "positive": 0,
+        "negative": 0,
+        "groups": 80
+      },
+      "gate_correct": 69,
+      "gate_flips": 0,
+      "mse": 0.03276436775922775
+    },
+    "disabled": {
+      "mode_correct": 68,
+      "mode_delta": {
+        "delta": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "positive": 0,
+        "negative": 0,
+        "groups": 80
+      },
+      "gate_correct": 69,
+      "gate_flips": 0,
+      "mse": 0.03276313468813896
+    }
+  },
+  "peak_vram_mb": 303.213056,
+  "checks": "Matched archived forecasts, hold labels and exchange counts. Inline and external interventions bit-exact. Disabled and unedited bit-exact."
+}

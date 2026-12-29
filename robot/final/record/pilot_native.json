@@ -1,0 +1,38 @@
+{
+ "lock": "1268ca1f80ebe66476db9716cdbee0eab64db0b5297791acf95544e7e43456ba",
+ "cases": [
+  {
+   "scene": "pot",
+   "variant": "main",
+   "seconds": 17.51490569114685,
+   "steps": 425,
+   "first": "dee64dbb39171c28ca93bca4108b2abdd944d286bbc2588b45b354b3d3b89552",
+   "state": "9ae67aa7e7dd9987ecd1f2930e2b061fb66a414dd94e4b575417356a556cbd90"
+  },
+  {
+   "scene": "pot",
+   "variant": "raw",
+   "seconds": 5.5686354637146,
+   "steps": 433,
+   "first": "dee64dbb39171c28ca93bca4108b2abdd944d286bbc2588b45b354b3d3b89552",
+   "state": "9ae67aa7e7dd9987ecd1f2930e2b061fb66a414dd94e4b575417356a556cbd90"
+  },
+  {
+   "scene": "fry",
+   "variant": "main",
+   "seconds": 7.5114710330963135,
+   "steps": 464,
+   "first": "d9b79aad2b15da42c96d27fd9c8435cd94afae84fab92a5fecb21f261d28af71",
+   "state": "31f5ed337ff3f6b08ae3873fd93dab0798b6cd00d4b23c370c4bed2900f9246c"
+  },
+  {
+   "scene": "fry",
+   "variant": "raw",
+   "seconds": 6.208251476287842,
+   "steps": 464,
+   "first": "d9b79aad2b15da42c96d27fd9c8435cd94afae84fab92a5fecb21f261d28af71",
+   "state": "31f5ed337ff3f6b08ae3873fd93dab0798b6cd00d4b23c370c4bed2900f9246c"
+  }
+ ],
+ "median": 6.859861254692078
+}

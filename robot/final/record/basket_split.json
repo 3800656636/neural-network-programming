@@ -1,0 +1,35 @@
+{
+ "soup": {
+  "count": 50,
+  "distinct": 50,
+  "hash": "67b044c8660c63169fd8089c20f5227fe394c9740a68e2e4f2611f82950323f9",
+  "complete_overlaps": 0,
+  "eval_overlaps": 0
+ },
+ "cheese": {
+  "count": 50,
+  "distinct": 50,
+  "hash": "2b32720b9c43aee28153fa453bdbe965191ef0d17c6af589100d5dd932f43d37",
+  "complete_overlaps": 0,
+  "eval_overlaps": 0
+ },
+ "tomato": {
+  "count": 50,
+  "distinct": 50,
+  "hash": "76374a67330fadb5dd5b5818f583cdd809f0704e3dc9bd046be7a1efccc11899",
+  "complete_overlaps": 0,
+  "eval_overlaps": 0
+ },
+ "ketchup": {
+  "count": 50,
+  "distinct": 50,
+  "hash": "39b0fb0f0e62211fc45d79c2e5e8baa502bfa64465c2f93343d08b60feccd810",
+  "complete_overlaps": 0,
+  "eval_overlaps": 0
+ },
+ "pair": {
+  "count": 50,
+  "distinct": 50,
+  "hash": "a46b7bd03ac6cfa6174fe540db4a6b8efeead01222b02f66ca2fb773758b0704"
+ }
+}

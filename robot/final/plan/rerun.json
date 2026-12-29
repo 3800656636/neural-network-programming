@@ -1,0 +1,29 @@
+{
+ "variant": "one forward pass of a Transformer conditioned on H, role, phase",
+ "pretrained": "tri and extended K4 held constant",
+ "old_lock": "f04e1c280c7ecba4d784416fa3c98a41928b597852fde4bee24e3b06c459474a",
+ "changed": [
+  "final/model/writer.pt",
+  "final/wordflow.py",
+  "final/world.py",
+  "lab/bank.py",
+  "lab/compile2.py",
+  "lab/memory/refine_A.pt"
+ ],
+ "old": {
+  "final/model/writer.pt": "969bc8bbc64059ba47cc11dcd3202120528b2602189355a9da3baa74b1de6d27",
+  "final/wordflow.py": "5bd0f792cbc514c70a8db6b693bb3bb348c64e7f8cfb78d4b08a5a9290dbbbff",
+  "final/world.py": "2ddde45a1dde6ccd2079459a67d14419c9bf5a0f526d36807505cd80113dda97",
+  "lab/bank.py": "0eafb249542b30eec7adaee95ced81eba824339a088d56c8faf7d85c1c35551b",
+  "lab/compile2.py": "1d2c740d683e7306b09cd2c7b93e8d2ed0c95eef23411ceec23cfdcc48e32344",
+  "lab/memory/refine_A.pt": "5ef899688cf63ae3370274d10da61ac7a0069bafcd2cdfc21f7500ca14ec14c6"
+ },
+ "new": {
+  "final/model/writer.pt": "ab0de4915b9351361216f76ae51443baaf9793a9a63a161cea6ccbe216235c7c",
+  "final/wordflow.py": "ddf113d5bcd0c66d17ead887f6a2cf8104dada9e292c664de76c342dc4e9086b",
+  "final/world.py": "9bff57ad239ba3009269ce8548ac2afc9dd88411cf24a6c05d106c2b89237311",
+  "lab/bank.py": "fc076cf0b8c9d76d99d8119c9c6c01c86860ebdf49e5fcbff7594b432ff5c58e",
+  "lab/compile2.py": "59b2ff0209ba52c7926a4b0b5ca3f148d178be4fcbb8b71fe6f975bd6b52e2e6",
+  "lab/memory/refine_A.pt": "2ceae141475db4116368e7aaefa4e7e6dc0fb37429329f8ec0cd50f054b8788a"
+ }
+}

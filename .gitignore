@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.env
+.venv/
+/downloads/
+/control/replay_results/
+*.pt
+*.zip
+*.log

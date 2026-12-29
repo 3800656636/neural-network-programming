@@ -1,0 +1,52 @@
+{
+ "origin": "yifengzhu-hf/LIBERO-datasets",
+ "ref": "f13aa24a3da8c43c7225569f28c562979fa0e35a",
+ "entries": [
+  {
+   "key": "soup",
+   "name": "libero_90/LIVING_ROOM_SCENE1_pick_up_the_alphabet_soup_and_put_it_in_the_basket_demo.hdf5",
+   "sha": "95479e7fbbde98d04aa90cb35475429ee984face159de74fa02eac9dc3e63757",
+   "size": 692219541
+  },
+  {
+   "key": "cheese",
+   "name": "libero_90/LIVING_ROOM_SCENE1_pick_up_the_cream_cheese_box_and_put_it_in_the_basket_demo.hdf5",
+   "sha": "26999202b1878a213adf1f5cb67b48622fe72a10d3fb8fcd5db5f6a7cfefa5b8",
+   "size": 740565396
+  },
+  {
+   "key": "tomato",
+   "name": "libero_90/LIVING_ROOM_SCENE1_pick_up_the_tomato_sauce_and_put_it_in_the_basket_demo.hdf5",
+   "sha": "bac9044f5584ebe8f6493dd8ef5235537660131c4c4c66a12abe7bae2a945076",
+   "size": 806284784
+  },
+  {
+   "key": "ketchup",
+   "name": "libero_90/LIVING_ROOM_SCENE1_pick_up_the_ketchup_and_put_it_in_the_basket_demo.hdf5",
+   "sha": "07a7f7b8422ba2608876876e49d9619bf6fa79dfedbf069b7e7c568eb058ba69",
+   "size": 863555906
+  }
+ ],
+ "sources": {
+  "soup": [
+   "99ae5af0f77aca18d2eab39e4b302a9af59ae86766b8e7dc528c08a75fa12515",
+   "20561884497cf21abe8222c3a9e1ef7fa80f28be166ecd42baabeb153815d075"
+  ],
+  "cheese": [
+   "750d8ec117142214ab2910df68290258be0b516adadc753a02297267028ea9dd",
+   "2788253a44b0398d99e8c785266220783c09dc1b83c2514edd9dae209162f8f7"
+  ],
+  "tomato": [
+   "cce015229a021baf1124562dd5efbc5bc65195926ecce34254c9da5728690816",
+   "4b3f96a87f4ff68691d313f882138496baf9f38316591c642cf58db033ce06dc"
+  ],
+  "ketchup": [
+   "4dda6bfe902c85a12e8bf54295f212d857d30fbadd43e7579a14c4b31f078121",
+   "87fc0e5cc97b6c81820eafe317f6303c9f2bd7b77894ce332454414ed8947af6"
+  ],
+  "pair": [
+   "e27ab37f512fe42e35771d6130f531e6a9656929e7b4c60b348b81360cf5675d",
+   "2113ea5923fcbbe1b57b428383934496072f062729d0b72d3021573d55d25abc"
+  ]
+ }
+}

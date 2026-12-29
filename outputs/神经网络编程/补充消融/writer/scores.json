@@ -1,0 +1,122 @@
+{
+  "archived": {
+    "n": 1488,
+    "correct": 1479,
+    "per_skill": [
+      487,
+      496,
+      496
+    ],
+    "abstain": 0,
+    "normalized_mse": 0.24480994045734406,
+    "all_three": 487
+  },
+  "archived_one_step": {
+    "n": 1488,
+    "correct": 1488,
+    "per_skill": [
+      496,
+      496,
+      496
+    ],
+    "abstain": 0,
+    "normalized_mse": 0.33751970529556274,
+    "all_three": 496
+  },
+  "no_write": {
+    "n": 1488,
+    "correct": 0,
+    "per_skill": [
+      0,
+      0,
+      0
+    ],
+    "abstain": 1488,
+    "normalized_mse": 0.9999993443489075,
+    "all_three": 0
+  },
+  "template": {
+    "n": 1488,
+    "correct": 0,
+    "per_skill": [
+      0,
+      0,
+      0
+    ],
+    "abstain": 1488,
+    "normalized_mse": 0.9886151552200317,
+    "all_three": 0
+  },
+  "direct904": {
+    "n": 1488,
+    "correct": 1485,
+    "per_skill": [
+      493,
+      496,
+      496
+    ],
+    "abstain": 0,
+    "normalized_mse": 0.25043386220932007,
+    "all_three": 493
+  },
+  "flow904": {
+    "n": 1488,
+    "correct": 1484,
+    "per_skill": [
+      492,
+      496,
+      496
+    ],
+    "abstain": 0,
+    "normalized_mse": 0.2433987855911255,
+    "all_three": 492
+  },
+  "direct1904": {
+    "n": 1488,
+    "correct": 1487,
+    "per_skill": [
+      495,
+      496,
+      496
+    ],
+    "abstain": 0,
+    "normalized_mse": 0.2514958679676056,
+    "all_three": 495
+  },
+  "flow1904": {
+    "n": 1488,
+    "correct": 1480,
+    "per_skill": [
+      488,
+      496,
+      496
+    ],
+    "abstain": 0,
+    "normalized_mse": 0.246896430850029,
+    "all_three": 488
+  },
+  "direct2904": {
+    "n": 1488,
+    "correct": 1486,
+    "per_skill": [
+      494,
+      496,
+      496
+    ],
+    "abstain": 0,
+    "normalized_mse": 0.24826860427856445,
+    "all_three": 494
+  },
+  "flow2904": {
+    "n": 1488,
+    "correct": 1475,
+    "per_skill": [
+      483,
+      496,
+      496
+    ],
+    "abstain": 0,
+    "normalized_mse": 0.24463970959186554,
+    "all_three": 483
+  }
+}

@@ -1,0 +1,7 @@
+﻿model,K,smallerID,largerID,down,up,tuneInternal,forcedInternal,tuneOutput,tuneGlobal
+att_91_both,8,7,6,-0.041554857,0.06276916,prog_9_0.25,prog_9_0.25,output_0.05,base
+cnn_91_both,16,3,8,-0.08578719,0.15388939,prog_9_0.25,prog_9_0.25,output_0.05,base
+gru_91_both,20,5,1,-0.07712544,0.12866963,prog_3_0.25,prog_3_0.25,output_0.05,base
+att_92_both,24,21,0,-0.08449459,0.14430523,prog_1_0.5,prog_1_0.5,output_0.05,base
+cnn_92_both,8,5,6,-0.061506175,0.14687698,prog_9_0.25,prog_9_0.25,output_0.05,base
+gru_92_both,20,8,17,-0.056646988,0.17249678,prog_9_0.25,prog_9_0.25,output_0.05,base

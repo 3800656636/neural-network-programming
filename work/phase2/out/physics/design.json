@@ -1,0 +1,6 @@
+{
+  "design_sha256": "9fae587172da0945670f079ce8ad67bfa4e1616185e1dcc2d3c1d590aa6b1a41",
+  "protocol": "Fixed 4800 updates. PC two-means on calibration latent units. Orient by fitted terminal horizontal displacement. Select largest signed terminal effect. Evaluate two actions and 97-point monotonicity per body. Bisection at 12 queries plus two brackets. Physical reference audited at doubled timestep resolution.",
+  "script_sha256": "51770908f135e749580d674d448443e6e6a3236a4e00d127ccc8bac1e1245f35",
+  "seed": 90436
+}

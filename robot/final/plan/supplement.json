@@ -1,0 +1,1362 @@
+[
+ {
+  "id": 10000,
+  "task": "pot",
+  "group": "appearance",
+  "init": 0,
+  "material": 0
+ },
+ {
+  "id": 10001,
+  "task": "pot",
+  "group": "multi",
+  "init": 0,
+  "material": 13,
+  "view": 761,
+  "background": 4,
+  "light": 2262
+ },
+ {
+  "id": 10002,
+  "task": "pot",
+  "group": "appearance",
+  "init": 1,
+  "material": 1
+ },
+ {
+  "id": 10003,
+  "task": "pot",
+  "group": "multi",
+  "init": 1,
+  "material": 14,
+  "view": 768,
+  "background": 23,
+  "light": 2269
+ },
+ {
+  "id": 10004,
+  "task": "pot",
+  "group": "appearance",
+  "init": 2,
+  "material": 2
+ },
+ {
+  "id": 10005,
+  "task": "pot",
+  "group": "multi",
+  "init": 2,
+  "material": 15,
+  "view": 748,
+  "background": 27,
+  "light": 2286
+ },
+ {
+  "id": 10006,
+  "task": "pot",
+  "group": "appearance",
+  "init": 3,
+  "material": 3
+ },
+ {
+  "id": 10007,
+  "task": "pot",
+  "group": "multi",
+  "init": 3,
+  "material": 16,
+  "view": 754,
+  "background": 10,
+  "light": 2274
+ },
+ {
+  "id": 10008,
+  "task": "pot",
+  "group": "appearance",
+  "init": 4,
+  "material": 4
+ },
+ {
+  "id": 10009,
+  "task": "pot",
+  "group": "multi",
+  "init": 4,
+  "material": 17,
+  "view": 738,
+  "background": 2,
+  "light": 2287
+ },
+ {
+  "id": 10010,
+  "task": "pot",
+  "group": "appearance",
+  "init": 5,
+  "material": 5
+ },
+ {
+  "id": 10011,
+  "task": "pot",
+  "group": "multi",
+  "init": 5,
+  "material": 18,
+  "view": 776,
+  "background": 18,
+  "light": 2267
+ },
+ {
+  "id": 10012,
+  "task": "pot",
+  "group": "appearance",
+  "init": 6,
+  "material": 6
+ },
+ {
+  "id": 10013,
+  "task": "pot",
+  "group": "multi",
+  "init": 6,
+  "material": 19,
+  "view": 773,
+  "background": 30,
+  "light": 2282
+ },
+ {
+  "id": 10014,
+  "task": "pot",
+  "group": "appearance",
+  "init": 7,
+  "material": 7
+ },
+ {
+  "id": 10015,
+  "task": "pot",
+  "group": "multi",
+  "init": 7,
+  "material": 20,
+  "view": 769,
+  "background": 17,
+  "light": 2246
+ },
+ {
+  "id": 10016,
+  "task": "pot",
+  "group": "appearance",
+  "init": 8,
+  "material": 8
+ },
+ {
+  "id": 10017,
+  "task": "pot",
+  "group": "multi",
+  "init": 8,
+  "material": 21,
+  "view": 737,
+  "background": 11,
+  "light": 2279
+ },
+ {
+  "id": 10018,
+  "task": "pot",
+  "group": "appearance",
+  "init": 9,
+  "material": 9
+ },
+ {
+  "id": 10019,
+  "task": "pot",
+  "group": "multi",
+  "init": 9,
+  "material": 22,
+  "view": 767,
+  "background": 31,
+  "light": 2249
+ },
+ {
+  "id": 10020,
+  "task": "pot",
+  "group": "appearance",
+  "init": 10,
+  "material": 10
+ },
+ {
+  "id": 10021,
+  "task": "pot",
+  "group": "multi",
+  "init": 10,
+  "material": 23,
+  "view": 766,
+  "background": 15,
+  "light": 2275
+ },
+ {
+  "id": 10022,
+  "task": "pot",
+  "group": "appearance",
+  "init": 11,
+  "material": 11
+ },
+ {
+  "id": 10023,
+  "task": "pot",
+  "group": "multi",
+  "init": 11,
+  "material": 24,
+  "view": 774,
+  "background": 13,
+  "light": 2268
+ },
+ {
+  "id": 10024,
+  "task": "pot",
+  "group": "appearance",
+  "init": 12,
+  "material": 12
+ },
+ {
+  "id": 10025,
+  "task": "pot",
+  "group": "multi",
+  "init": 12,
+  "material": 25,
+  "view": 770,
+  "background": 28,
+  "light": 2276
+ },
+ {
+  "id": 10026,
+  "task": "pot",
+  "group": "appearance",
+  "init": 13,
+  "material": 13
+ },
+ {
+  "id": 10027,
+  "task": "pot",
+  "group": "multi",
+  "init": 13,
+  "material": 26,
+  "view": 772,
+  "background": 8,
+  "light": 2258
+ },
+ {
+  "id": 10028,
+  "task": "pot",
+  "group": "appearance",
+  "init": 14,
+  "material": 14
+ },
+ {
+  "id": 10029,
+  "task": "pot",
+  "group": "multi",
+  "init": 14,
+  "material": 27,
+  "view": 745,
+  "background": 7,
+  "light": 2264
+ },
+ {
+  "id": 10030,
+  "task": "pot",
+  "group": "appearance",
+  "init": 15,
+  "material": 15
+ },
+ {
+  "id": 10031,
+  "task": "pot",
+  "group": "multi",
+  "init": 15,
+  "material": 28,
+  "view": 771,
+  "background": 6,
+  "light": 2280
+ },
+ {
+  "id": 10032,
+  "task": "pot",
+  "group": "appearance",
+  "init": 16,
+  "material": 16
+ },
+ {
+  "id": 10033,
+  "task": "pot",
+  "group": "multi",
+  "init": 16,
+  "material": 29,
+  "view": 759,
+  "background": 25,
+  "light": 2273
+ },
+ {
+  "id": 10034,
+  "task": "pot",
+  "group": "appearance",
+  "init": 17,
+  "material": 17
+ },
+ {
+  "id": 10035,
+  "task": "pot",
+  "group": "multi",
+  "init": 17,
+  "material": 30,
+  "view": 752,
+  "background": 19,
+  "light": 2251
+ },
+ {
+  "id": 10036,
+  "task": "pot",
+  "group": "appearance",
+  "init": 18,
+  "material": 18
+ },
+ {
+  "id": 10037,
+  "task": "pot",
+  "group": "multi",
+  "init": 18,
+  "material": 31,
+  "view": 780,
+  "background": 3,
+  "light": 2263
+ },
+ {
+  "id": 10038,
+  "task": "pot",
+  "group": "appearance",
+  "init": 19,
+  "material": 19
+ },
+ {
+  "id": 10039,
+  "task": "pot",
+  "group": "multi",
+  "init": 19,
+  "material": 32,
+  "view": 742,
+  "background": 16,
+  "light": 2255
+ },
+ {
+  "id": 10040,
+  "task": "pot",
+  "group": "appearance",
+  "init": 20,
+  "material": 20
+ },
+ {
+  "id": 10041,
+  "task": "pot",
+  "group": "multi",
+  "init": 20,
+  "material": 33,
+  "view": 740,
+  "background": 24,
+  "light": 2277
+ },
+ {
+  "id": 10042,
+  "task": "pot",
+  "group": "appearance",
+  "init": 21,
+  "material": 21
+ },
+ {
+  "id": 10043,
+  "task": "pot",
+  "group": "multi",
+  "init": 21,
+  "material": 34,
+  "view": 758,
+  "background": 14,
+  "light": 2266
+ },
+ {
+  "id": 10044,
+  "task": "pot",
+  "group": "appearance",
+  "init": 22,
+  "material": 22
+ },
+ {
+  "id": 10045,
+  "task": "pot",
+  "group": "multi",
+  "init": 22,
+  "material": 35,
+  "view": 751,
+  "background": 29,
+  "light": 2284
+ },
+ {
+  "id": 10046,
+  "task": "pot",
+  "group": "appearance",
+  "init": 23,
+  "material": 23
+ },
+ {
+  "id": 10047,
+  "task": "pot",
+  "group": "multi",
+  "init": 23,
+  "material": 36,
+  "view": 750,
+  "background": 26,
+  "light": 2250
+ },
+ {
+  "id": 10048,
+  "task": "pot",
+  "group": "appearance",
+  "init": 24,
+  "material": 24
+ },
+ {
+  "id": 10049,
+  "task": "pot",
+  "group": "multi",
+  "init": 24,
+  "material": 37,
+  "view": 757,
+  "background": 20,
+  "light": 2259
+ },
+ {
+  "id": 10050,
+  "task": "pot",
+  "group": "appearance",
+  "init": 25,
+  "material": 25
+ },
+ {
+  "id": 10051,
+  "task": "pot",
+  "group": "multi",
+  "init": 25,
+  "material": 38,
+  "view": 746,
+  "background": 22,
+  "light": 2281
+ },
+ {
+  "id": 10052,
+  "task": "pot",
+  "group": "appearance",
+  "init": 26,
+  "material": 26
+ },
+ {
+  "id": 10053,
+  "task": "pot",
+  "group": "multi",
+  "init": 26,
+  "material": 39,
+  "view": 755,
+  "background": 1,
+  "light": 2253
+ },
+ {
+  "id": 10054,
+  "task": "pot",
+  "group": "appearance",
+  "init": 27,
+  "material": 27
+ },
+ {
+  "id": 10055,
+  "task": "pot",
+  "group": "multi",
+  "init": 27,
+  "material": 0,
+  "view": 747,
+  "background": 12,
+  "light": 2265
+ },
+ {
+  "id": 10056,
+  "task": "pot",
+  "group": "appearance",
+  "init": 28,
+  "material": 28
+ },
+ {
+  "id": 10057,
+  "task": "pot",
+  "group": "multi",
+  "init": 28,
+  "material": 1,
+  "view": 775,
+  "background": 32,
+  "light": 2283
+ },
+ {
+  "id": 10058,
+  "task": "pot",
+  "group": "appearance",
+  "init": 29,
+  "material": 29
+ },
+ {
+  "id": 10059,
+  "task": "pot",
+  "group": "multi",
+  "init": 29,
+  "material": 2,
+  "view": 779,
+  "background": 21,
+  "light": 2257
+ },
+ {
+  "id": 10060,
+  "task": "pot",
+  "group": "appearance",
+  "init": 30,
+  "material": 30
+ },
+ {
+  "id": 10061,
+  "task": "pot",
+  "group": "multi",
+  "init": 30,
+  "material": 3,
+  "view": 743,
+  "background": 9,
+  "light": 2285
+ },
+ {
+  "id": 10062,
+  "task": "pot",
+  "group": "appearance",
+  "init": 31,
+  "material": 31
+ },
+ {
+  "id": 10063,
+  "task": "pot",
+  "group": "multi",
+  "init": 31,
+  "material": 4,
+  "view": 778,
+  "background": 33,
+  "light": 2248
+ },
+ {
+  "id": 10064,
+  "task": "pot",
+  "group": "appearance",
+  "init": 32,
+  "material": 32
+ },
+ {
+  "id": 10065,
+  "task": "pot",
+  "group": "multi",
+  "init": 32,
+  "material": 5,
+  "view": 739,
+  "background": 5,
+  "light": 2252
+ },
+ {
+  "id": 10066,
+  "task": "pot",
+  "group": "appearance",
+  "init": 33,
+  "material": 33
+ },
+ {
+  "id": 10067,
+  "task": "pot",
+  "group": "multi",
+  "init": 33,
+  "material": 6,
+  "view": 735,
+  "background": 4,
+  "light": 2260
+ },
+ {
+  "id": 10068,
+  "task": "pot",
+  "group": "appearance",
+  "init": 34,
+  "material": 34
+ },
+ {
+  "id": 10069,
+  "task": "pot",
+  "group": "multi",
+  "init": 34,
+  "material": 7,
+  "view": 765,
+  "background": 23,
+  "light": 2261
+ },
+ {
+  "id": 10070,
+  "task": "pot",
+  "group": "appearance",
+  "init": 35,
+  "material": 35
+ },
+ {
+  "id": 10071,
+  "task": "pot",
+  "group": "multi",
+  "init": 35,
+  "material": 8,
+  "view": 741,
+  "background": 27,
+  "light": 2254
+ },
+ {
+  "id": 10072,
+  "task": "pot",
+  "group": "appearance",
+  "init": 36,
+  "material": 36
+ },
+ {
+  "id": 10073,
+  "task": "pot",
+  "group": "multi",
+  "init": 36,
+  "material": 9,
+  "view": 756,
+  "background": 10,
+  "light": 2278
+ },
+ {
+  "id": 10074,
+  "task": "pot",
+  "group": "appearance",
+  "init": 37,
+  "material": 37
+ },
+ {
+  "id": 10075,
+  "task": "pot",
+  "group": "multi",
+  "init": 37,
+  "material": 10,
+  "view": 749,
+  "background": 2,
+  "light": 2247
+ },
+ {
+  "id": 10076,
+  "task": "pot",
+  "group": "appearance",
+  "init": 38,
+  "material": 38
+ },
+ {
+  "id": 10077,
+  "task": "pot",
+  "group": "multi",
+  "init": 38,
+  "material": 11,
+  "view": 777,
+  "background": 18,
+  "light": 2270
+ },
+ {
+  "id": 10078,
+  "task": "pot",
+  "group": "appearance",
+  "init": 39,
+  "material": 39
+ },
+ {
+  "id": 10079,
+  "task": "pot",
+  "group": "multi",
+  "init": 39,
+  "material": 12,
+  "view": 781,
+  "background": 30,
+  "light": 2256
+ },
+ {
+  "id": 10080,
+  "task": "k4",
+  "group": "appearance",
+  "init": 0,
+  "material": 0
+ },
+ {
+  "id": 10081,
+  "task": "k4",
+  "group": "multi",
+  "init": 0,
+  "material": 13,
+  "view": 804,
+  "background": 68,
+  "light": 2314
+ },
+ {
+  "id": 10082,
+  "task": "k4",
+  "group": "appearance",
+  "init": 1,
+  "material": 1
+ },
+ {
+  "id": 10083,
+  "task": "k4",
+  "group": "multi",
+  "init": 1,
+  "material": 14,
+  "view": 812,
+  "background": 65,
+  "light": 2332
+ },
+ {
+  "id": 10084,
+  "task": "k4",
+  "group": "appearance",
+  "init": 2,
+  "material": 2
+ },
+ {
+  "id": 10085,
+  "task": "k4",
+  "group": "multi",
+  "init": 2,
+  "material": 15,
+  "view": 829,
+  "background": 66,
+  "light": 2328
+ },
+ {
+  "id": 10086,
+  "task": "k4",
+  "group": "appearance",
+  "init": 3,
+  "material": 3
+ },
+ {
+  "id": 10087,
+  "task": "k4",
+  "group": "multi",
+  "init": 3,
+  "material": 16,
+  "view": 782,
+  "background": 69,
+  "light": 2317
+ },
+ {
+  "id": 10088,
+  "task": "k4",
+  "group": "appearance",
+  "init": 4,
+  "material": 4
+ },
+ {
+  "id": 10089,
+  "task": "k4",
+  "group": "multi",
+  "init": 4,
+  "material": 17,
+  "view": 797,
+  "background": 37,
+  "light": 2326
+ },
+ {
+  "id": 10090,
+  "task": "k4",
+  "group": "appearance",
+  "init": 5,
+  "material": 5
+ },
+ {
+  "id": 10091,
+  "task": "k4",
+  "group": "multi",
+  "init": 5,
+  "material": 18,
+  "view": 822,
+  "background": 51,
+  "light": 2320
+ },
+ {
+  "id": 10092,
+  "task": "k4",
+  "group": "appearance",
+  "init": 6,
+  "material": 6
+ },
+ {
+  "id": 10093,
+  "task": "k4",
+  "group": "multi",
+  "init": 6,
+  "material": 19,
+  "view": 786,
+  "background": 56,
+  "light": 2321
+ },
+ {
+  "id": 10094,
+  "task": "k4",
+  "group": "appearance",
+  "init": 7,
+  "material": 7
+ },
+ {
+  "id": 10095,
+  "task": "k4",
+  "group": "multi",
+  "init": 7,
+  "material": 20,
+  "view": 827,
+  "background": 62,
+  "light": 2296
+ },
+ {
+  "id": 10096,
+  "task": "k4",
+  "group": "appearance",
+  "init": 8,
+  "material": 8
+ },
+ {
+  "id": 10097,
+  "task": "k4",
+  "group": "multi",
+  "init": 8,
+  "material": 21,
+  "view": 820,
+  "background": 64,
+  "light": 2299
+ },
+ {
+  "id": 10098,
+  "task": "k4",
+  "group": "appearance",
+  "init": 9,
+  "material": 9
+ },
+ {
+  "id": 10099,
+  "task": "k4",
+  "group": "multi",
+  "init": 9,
+  "material": 22,
+  "view": 796,
+  "background": 77,
+  "light": 2302
+ },
+ {
+  "id": 10100,
+  "task": "k4",
+  "group": "appearance",
+  "init": 10,
+  "material": 10
+ },
+ {
+  "id": 10101,
+  "task": "k4",
+  "group": "multi",
+  "init": 10,
+  "material": 23,
+  "view": 784,
+  "background": 46,
+  "light": 2292
+ },
+ {
+  "id": 10102,
+  "task": "k4",
+  "group": "appearance",
+  "init": 11,
+  "material": 11
+ },
+ {
+  "id": 10103,
+  "task": "k4",
+  "group": "multi",
+  "init": 11,
+  "material": 24,
+  "view": 826,
+  "background": 45,
+  "light": 2289
+ },
+ {
+  "id": 10104,
+  "task": "k4",
+  "group": "appearance",
+  "init": 12,
+  "material": 12
+ },
+ {
+  "id": 10105,
+  "task": "k4",
+  "group": "multi",
+  "init": 12,
+  "material": 25,
+  "view": 809,
+  "background": 39,
+  "light": 2290
+ },
+ {
+  "id": 10106,
+  "task": "k4",
+  "group": "appearance",
+  "init": 13,
+  "material": 13
+ },
+ {
+  "id": 10107,
+  "task": "k4",
+  "group": "multi",
+  "init": 13,
+  "material": 26,
+  "view": 828,
+  "background": 59,
+  "light": 2306
+ },
+ {
+  "id": 10108,
+  "task": "k4",
+  "group": "appearance",
+  "init": 14,
+  "material": 14
+ },
+ {
+  "id": 10109,
+  "task": "k4",
+  "group": "multi",
+  "init": 14,
+  "material": 27,
+  "view": 787,
+  "background": 34,
+  "light": 2288
+ },
+ {
+  "id": 10110,
+  "task": "k4",
+  "group": "appearance",
+  "init": 15,
+  "material": 15
+ },
+ {
+  "id": 10111,
+  "task": "k4",
+  "group": "multi",
+  "init": 15,
+  "material": 28,
+  "view": 806,
+  "background": 50,
+  "light": 2323
+ },
+ {
+  "id": 10112,
+  "task": "k4",
+  "group": "appearance",
+  "init": 16,
+  "material": 16
+ },
+ {
+  "id": 10113,
+  "task": "k4",
+  "group": "multi",
+  "init": 16,
+  "material": 29,
+  "view": 798,
+  "background": 72,
+  "light": 2305
+ },
+ {
+  "id": 10114,
+  "task": "k4",
+  "group": "appearance",
+  "init": 17,
+  "material": 17
+ },
+ {
+  "id": 10115,
+  "task": "k4",
+  "group": "multi",
+  "init": 17,
+  "material": 30,
+  "view": 788,
+  "background": 38,
+  "light": 2300
+ },
+ {
+  "id": 10116,
+  "task": "k4",
+  "group": "appearance",
+  "init": 18,
+  "material": 18
+ },
+ {
+  "id": 10117,
+  "task": "k4",
+  "group": "multi",
+  "init": 18,
+  "material": 31,
+  "view": 815,
+  "background": 47,
+  "light": 2330
+ },
+ {
+  "id": 10118,
+  "task": "k4",
+  "group": "appearance",
+  "init": 19,
+  "material": 19
+ },
+ {
+  "id": 10119,
+  "task": "k4",
+  "group": "multi",
+  "init": 19,
+  "material": 32,
+  "view": 792,
+  "background": 75,
+  "light": 2322
+ },
+ {
+  "id": 10120,
+  "task": "k4",
+  "group": "appearance",
+  "init": 20,
+  "material": 20
+ },
+ {
+  "id": 10121,
+  "task": "k4",
+  "group": "multi",
+  "init": 20,
+  "material": 33,
+  "view": 810,
+  "background": 54,
+  "light": 2318
+ },
+ {
+  "id": 10122,
+  "task": "k4",
+  "group": "appearance",
+  "init": 21,
+  "material": 21
+ },
+ {
+  "id": 10123,
+  "task": "k4",
+  "group": "multi",
+  "init": 21,
+  "material": 34,
+  "view": 795,
+  "background": 60,
+  "light": 2331
+ },
+ {
+  "id": 10124,
+  "task": "k4",
+  "group": "appearance",
+  "init": 22,
+  "material": 22
+ },
+ {
+  "id": 10125,
+  "task": "k4",
+  "group": "multi",
+  "init": 22,
+  "material": 35,
+  "view": 785,
+  "background": 76,
+  "light": 2333
+ },
+ {
+  "id": 10126,
+  "task": "k4",
+  "group": "appearance",
+  "init": 23,
+  "material": 23
+ },
+ {
+  "id": 10127,
+  "task": "k4",
+  "group": "multi",
+  "init": 23,
+  "material": 36,
+  "view": 801,
+  "background": 40,
+  "light": 2319
+ },
+ {
+  "id": 10128,
+  "task": "k4",
+  "group": "appearance",
+  "init": 24,
+  "material": 24
+ },
+ {
+  "id": 10129,
+  "task": "k4",
+  "group": "multi",
+  "init": 24,
+  "material": 37,
+  "view": 823,
+  "background": 48,
+  "light": 2335
+ },
+ {
+  "id": 10130,
+  "task": "k4",
+  "group": "appearance",
+  "init": 25,
+  "material": 25
+ },
+ {
+  "id": 10131,
+  "task": "k4",
+  "group": "multi",
+  "init": 25,
+  "material": 38,
+  "view": 817,
+  "background": 35,
+  "light": 2315
+ },
+ {
+  "id": 10132,
+  "task": "k4",
+  "group": "appearance",
+  "init": 26,
+  "material": 26
+ },
+ {
+  "id": 10133,
+  "task": "k4",
+  "group": "multi",
+  "init": 26,
+  "material": 39,
+  "view": 805,
+  "background": 74,
+  "light": 2294
+ },
+ {
+  "id": 10134,
+  "task": "k4",
+  "group": "appearance",
+  "init": 27,
+  "material": 27
+ },
+ {
+  "id": 10135,
+  "task": "k4",
+  "group": "multi",
+  "init": 27,
+  "material": 0,
+  "view": 808,
+  "background": 41,
+  "light": 2308
+ },
+ {
+  "id": 10136,
+  "task": "k4",
+  "group": "appearance",
+  "init": 28,
+  "material": 28
+ },
+ {
+  "id": 10137,
+  "task": "k4",
+  "group": "multi",
+  "init": 28,
+  "material": 1,
+  "view": 793,
+  "background": 61,
+  "light": 2307
+ },
+ {
+  "id": 10138,
+  "task": "k4",
+  "group": "appearance",
+  "init": 29,
+  "material": 29
+ },
+ {
+  "id": 10139,
+  "task": "k4",
+  "group": "multi",
+  "init": 29,
+  "material": 2,
+  "view": 790,
+  "background": 78,
+  "light": 2310
+ },
+ {
+  "id": 10140,
+  "task": "k4",
+  "group": "appearance",
+  "init": 30,
+  "material": 30
+ },
+ {
+  "id": 10141,
+  "task": "k4",
+  "group": "multi",
+  "init": 30,
+  "material": 3,
+  "view": 824,
+  "background": 73,
+  "light": 2297
+ },
+ {
+  "id": 10142,
+  "task": "k4",
+  "group": "appearance",
+  "init": 31,
+  "material": 31
+ },
+ {
+  "id": 10143,
+  "task": "k4",
+  "group": "multi",
+  "init": 31,
+  "material": 4,
+  "view": 799,
+  "background": 43,
+  "light": 2311
+ },
+ {
+  "id": 10144,
+  "task": "k4",
+  "group": "appearance",
+  "init": 32,
+  "material": 32
+ },
+ {
+  "id": 10145,
+  "task": "k4",
+  "group": "multi",
+  "init": 32,
+  "material": 5,
+  "view": 800,
+  "background": 52,
+  "light": 2316
+ },
+ {
+  "id": 10146,
+  "task": "k4",
+  "group": "appearance",
+  "init": 33,
+  "material": 33
+ },
+ {
+  "id": 10147,
+  "task": "k4",
+  "group": "multi",
+  "init": 33,
+  "material": 6,
+  "view": 821,
+  "background": 42,
+  "light": 2304
+ },
+ {
+  "id": 10148,
+  "task": "k4",
+  "group": "appearance",
+  "init": 34,
+  "material": 34
+ },
+ {
+  "id": 10149,
+  "task": "k4",
+  "group": "multi",
+  "init": 34,
+  "material": 7,
+  "view": 791,
+  "background": 58,
+  "light": 2329
+ },
+ {
+  "id": 10150,
+  "task": "k4",
+  "group": "appearance",
+  "init": 35,
+  "material": 35
+ },
+ {
+  "id": 10151,
+  "task": "k4",
+  "group": "multi",
+  "init": 35,
+  "material": 8,
+  "view": 807,
+  "background": 71,
+  "light": 2295
+ },
+ {
+  "id": 10152,
+  "task": "k4",
+  "group": "appearance",
+  "init": 36,
+  "material": 36
+ },
+ {
+  "id": 10153,
+  "task": "k4",
+  "group": "multi",
+  "init": 36,
+  "material": 9,
+  "view": 789,
+  "background": 53,
+  "light": 2298
+ },
+ {
+  "id": 10154,
+  "task": "k4",
+  "group": "appearance",
+  "init": 37,
+  "material": 37
+ },
+ {
+  "id": 10155,
+  "task": "k4",
+  "group": "multi",
+  "init": 37,
+  "material": 10,
+  "view": 813,
+  "background": 49,
+  "light": 2301
+ },
+ {
+  "id": 10156,
+  "task": "k4",
+  "group": "appearance",
+  "init": 38,
+  "material": 38
+ },
+ {
+  "id": 10157,
+  "task": "k4",
+  "group": "multi",
+  "init": 38,
+  "material": 11,
+  "view": 825,
+  "background": 70,
+  "light": 2325
+ },
+ {
+  "id": 10158,
+  "task": "k4",
+  "group": "appearance",
+  "init": 39,
+  "material": 39
+ },
+ {
+  "id": 10159,
+  "task": "k4",
+  "group": "multi",
+  "init": 39,
+  "material": 12,
+  "view": 818,
+  "background": 55,
+  "light": 2309
+ }
+]

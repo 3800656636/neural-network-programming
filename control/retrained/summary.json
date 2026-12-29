@@ -1,0 +1,100 @@
+{
+  "clean": {
+    "right": 512,
+    "n": 512,
+    "mean": 30.876953125,
+    "max": 33,
+    "wrong": 0
+  },
+  "random40": {
+    "right": 254,
+    "n": 512,
+    "mean": 40.0,
+    "max": 40,
+    "wrong": 0
+  },
+  "diag40": {
+    "right": 455,
+    "n": 512,
+    "mean": 40.0,
+    "max": 40,
+    "wrong": 0
+  },
+  "random88": {
+    "right": 509,
+    "n": 512,
+    "mean": 88.0,
+    "max": 88,
+    "wrong": 0
+  },
+  "copy": {
+    "right": 0,
+    "n": 512,
+    "mean": 30.890625,
+    "max": 33,
+    "wrong": 0
+  },
+  "near": {
+    "right": 512,
+    "n": 512,
+    "mean": 31.146484375,
+    "max": 34,
+    "wrong": 0
+  },
+  "main": {
+    "items": 921600,
+    "total": 921600,
+    "programs": 1024,
+    "program_count": 1024,
+    "worst": 0.002033206227257144
+  },
+  "noA": {
+    "items": 0,
+    "total": 921600,
+    "programs": 0,
+    "program_count": 1024,
+    "worst": 2.514310928307685
+  },
+  "noB": {
+    "items": 0,
+    "total": 921600,
+    "programs": 0,
+    "program_count": 1024,
+    "worst": 2.3681697408107207
+  },
+  "toggle": {
+    "items": 0,
+    "total": 921600,
+    "programs": 0,
+    "program_count": 1024,
+    "worst": 4.600550738557848
+  },
+  "weak": {
+    "items": 4273,
+    "total": 921600,
+    "programs": 0,
+    "program_count": 1024,
+    "worst": 4.247208709596895
+  },
+  "twice": {
+    "items": 921600,
+    "total": 921600,
+    "programs": 1024,
+    "program_count": 1024,
+    "worst": 0.0010918212283000555
+  },
+  "half": {
+    "items": 921600,
+    "total": 921600,
+    "programs": 1024,
+    "program_count": 1024,
+    "worst": 0.0019462242209112705
+  },
+  "int8": {
+    "items": 910140,
+    "total": 921600,
+    "programs": 657,
+    "program_count": 1024,
+    "worst": 3.2564449458738856
+  }
+}

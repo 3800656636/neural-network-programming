@@ -1,0 +1,22 @@
+{
+ "write": {
+  "correct": 560,
+  "idle": 0,
+  "n": 560
+ },
+ "wrong": {
+  "correct": 0,
+  "idle": 560,
+  "n": 560
+ },
+ "scramble": {
+  "correct": 49,
+  "idle": 501,
+  "n": 560
+ },
+ "off": {
+  "correct": 0,
+  "idle": 560,
+  "n": 560
+ }
+}

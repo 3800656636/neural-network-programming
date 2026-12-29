@@ -1,0 +1,23 @@
+{
+  "sha": "a031ad49f1ad71378d41a5c4f86bc02f6750ae589530535d52625ab7c05a8565",
+  "train": [
+    0,
+    39
+  ],
+  "test": [
+    45,
+    49
+  ],
+  "seeds": [
+    904,
+    1904,
+    2904
+  ],
+  "steps": 2450,
+  "primary": "correct calls on 3 candidate skills plus idle",
+  "secondary": "normalized error vs candidate forecast; relative to no write",
+  "cache": "only frozen inputs before final write",
+  "adr": "archived frozen",
+  "architecture": "same SkillFlow, direct sees fixed zero state and clock; same minibatch sequence",
+  "decoding": "original decision.match"
+}

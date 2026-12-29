@@ -1,0 +1,151 @@
+{
+  "sound": {
+    "count": 1920,
+    "runtime_mismatches": 0,
+    "program": [
+      "repeat",
+      "bandlimit"
+    ],
+    "balanced_accuracy": {
+      "stem": 0.4986111111111111,
+      "input": 0.49722222222222223,
+      "human": 0.98125,
+      "transformer": 0.47500000000000003,
+      "native": 0.49895833333333334,
+      "cluster": 0.5,
+      "text_graph": 0.4010416666666667,
+      "flow": 0.4076388888888889,
+      "feedback": 0.5065972222222221,
+      "extracted": 0.4996527777777778,
+      "relations_input": 0.9652777777777778,
+      "relations_trained": 0.91875,
+      "relations_shuffled": 0.5,
+      "relations_untrained": 0.9416666666666667
+    }
+  },
+  "vision": {
+    "count": 515,
+    "runtime_mismatches": 0,
+    "program": [
+      "rare",
+      "discontinuity"
+    ],
+    "balanced_accuracy": {
+      "stem": 0.50002952407196,
+      "input": 0.5477896311459276,
+      "human": 0.8704483722394993,
+      "transformer": 0.5306066212652049,
+      "native": 0.5028146281935204,
+      "cluster": 0.4844900208636775,
+      "text_graph": 0.5,
+      "flow": 0.5,
+      "feedback": 0.4931504153052789,
+      "extracted": 0.47207022792583553,
+      "relations_input": 0.6698519859859071,
+      "relations_trained": 0.49462661890327914,
+      "relations_shuffled": 0.49462661890327914,
+      "relations_untrained": 0.5304688422627248
+    }
+  },
+  "finance": {
+    "count": 248,
+    "runtime_mismatches": 0,
+    "program": [
+      "volatility",
+      "decorrelation"
+    ],
+    "balanced_accuracy": {
+      "stem": 0.49742268041237114,
+      "input": 0.4845360824742268,
+      "human": 0.5744558991981672,
+      "transformer": 0.49742268041237114,
+      "native": 0.44778541428025964,
+      "cluster": 0.5,
+      "text_graph": 0.5,
+      "flow": 0.5,
+      "feedback": 0.5,
+      "extracted": 0.4940817105765559,
+      "relations_input": 0.47833142420771285,
+      "relations_trained": 0.4580946926307751,
+      "relations_shuffled": 0.4385261550210004,
+      "relations_untrained": 0.4912180221458572
+    }
+  },
+  "cross_audio": {
+    "count": 1440,
+    "runtime_mismatches": 0,
+    "program": [
+      "periodic",
+      "break"
+    ],
+    "balanced_accuracy": {
+      "stem": 0.7041666666666667,
+      "input": 0.49166666666666664,
+      "human": 0.937037037037037,
+      "transformer": 0.5,
+      "native": 0.6976851851851852,
+      "cluster": 0.7375,
+      "text_graph": 0.39722222222222225,
+      "flow": 0.37962962962962965,
+      "feedback": 0.7671296296296296,
+      "extracted": 0.6291666666666667,
+      "relations_input": 0.9305555555555556,
+      "relations_trained": 0.889351851851852,
+      "relations_shuffled": 0.5,
+      "relations_untrained": 0.8981481481481481
+    }
+  },
+  "cross_finance": {
+    "count": 1396,
+    "runtime_mismatches": 0,
+    "program": [
+      "periodic",
+      "break"
+    ],
+    "balanced_accuracy": {
+      "stem": 0.5458452722063037,
+      "input": 0.4995224450811843,
+      "human": 0.9355300859598854,
+      "transformer": 0.55396370582617,
+      "native": 0.5367717287488061,
+      "cluster": 0.5415472779369628,
+      "text_graph": 0.4665711556829035,
+      "flow": 0.46800382043935057,
+      "feedback": 0.49522445081184335,
+      "extracted": 0.5448901623686724,
+      "relations_input": 0.9240687679083095,
+      "relations_trained": 0.7607449856733524,
+      "relations_shuffled": 0.5,
+      "relations_untrained": 0.7421203438395416
+    }
+  },
+  "cross_motion": {
+    "count": 1440,
+    "runtime_mismatches": 0,
+    "program": [
+      "periodic",
+      "break"
+    ],
+    "balanced_accuracy": {
+      "stem": 0.5064814814814815,
+      "input": 0.5101851851851852,
+      "human": 1.0,
+      "transformer": 0.5467592592592593,
+      "native": 0.5162037037037037,
+      "cluster": 0.5,
+      "text_graph": 0.549074074074074,
+      "flow": 0.5407407407407407,
+      "feedback": 0.5,
+      "extracted": 0.5291666666666667,
+      "relations_input": 1.0,
+      "relations_trained": 0.9949074074074074,
+      "relations_shuffled": 0.5,
+      "relations_untrained": 0.9958333333333333
+    }
+  },
+  "physics": {
+    "count": 768,
+    "critical_forces": 384,
+    "runtime_mismatches": 0
+  }
+}

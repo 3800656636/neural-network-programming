@@ -1,0 +1,10 @@
+{
+ "total": 327,
+ "overlap": [
+  39
+ ],
+ "eligible": 281,
+ "n": 200,
+ "data_sha": "ed57b64db7a47ad9b0f4e210236c8ba77b22d70f6ba85e8fdb5e5319f32885e6",
+ "meta_sha": "5fa49153c119f86f6a2596d6a2af45fe9783f4bed3b9c44ed3066b52cf2dca74"
+}

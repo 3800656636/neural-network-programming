@@ -1,0 +1,27 @@
+{
+ "write": {
+  "calls": 1521,
+  "correct": 1520,
+  "abstain": 0
+ },
+ "wrong": {
+  "calls": 1521,
+  "correct": 0,
+  "abstain": 1521
+ },
+ "off": {
+  "calls": 1521,
+  "correct": 0,
+  "abstain": 1521
+ },
+ "scramble": {
+  "calls": 1521,
+  "correct": 5,
+  "abstain": 1516
+ },
+ "random": {
+  "calls": 1521,
+  "correct": 0,
+  "abstain": 1520
+ }
+}

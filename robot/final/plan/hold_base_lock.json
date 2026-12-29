@@ -1,0 +1,8 @@
+{
+ "holding.py": "ccc73b2e7c68d6e0b780c683569defc7d362faa500934f1d1aa91e46a071d7d9",
+ "probegrip.py": "c9f37745aaa14df68b95175ee888558356375a90b99b1fec8b2317be5fbe9111",
+ "model/hold_cup.pt": "05b53a5dbd86cc0d2383477b68f479f8aa584bdad56a6a2293405d60735efec5",
+ "record/discover_cup.json": "72cfd12c14dd287330ada45f8081de26d12f5814afc856734f6af4ad2309f9d9",
+ "model/tri.pt": "d0c7b13bdf0c5e0fb88fe2e3e23927666988eac194a791c6f9ac2a87794d310d",
+ "grade.py": "def6f64b145f3f2c9250ad853f8cddeb6ddd386dca161c9e51451b162136c841"
+}

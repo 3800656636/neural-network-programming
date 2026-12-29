@@ -1,0 +1,902 @@
+[
+ {
+  "id": "f1_pot_0_0_main",
+  "scene": "pot",
+  "state": true,
+  "frame": true,
+  "same_choices": true,
+  "simple": 1,
+  "flow": 1
+ },
+ {
+  "id": "f1_pot_0_1_main",
+  "scene": "pot",
+  "state": true,
+  "frame": true,
+  "same_choices": true,
+  "simple": 1,
+  "flow": 1
+ },
+ {
+  "id": "f1_pot_0_2_main",
+  "scene": "pot",
+  "state": true,
+  "frame": true,
+  "same_choices": true,
+  "simple": 1,
+  "flow": 1
+ },
+ {
+  "id": "f1_pot_0_3_main",
+  "scene": "pot",
+  "state": true,
+  "frame": true,
+  "same_choices": true,
+  "simple": 1,
+  "flow": 1
+ },
+ {
+  "id": "f1_pot_0_4_main",
+  "scene": "pot",
+  "state": true,
+  "frame": true,
+  "same_choices": true,
+  "simple": 1,
+  "flow": 1
+ },
+ {
+  "id": "f1_pot_0_5_main",
+  "scene": "pot",
+  "state": true,
+  "frame": true,
+  "same_choices": true,
+  "simple": 1,
+  "flow": 1
+ },
+ {
+  "id": "f1_pot_0_6_main",
+  "scene": "pot",
+  "state": true,
+  "frame": true,
+  "same_choices": true,
+  "simple": 0,
+  "flow": 0
+ },
+ {
+  "id": "f1_pot_0_7_main",
+  "scene": "pot",
+  "state": true,
+  "frame": true,
+  "same_choices": true,
+  "simple": 1,
+  "flow": 1
+ },
+ {
+  "id": "f1_pot_0_8_main",
+  "scene": "pot",
+  "state": true,
+  "frame": true,
+  "same_choices": true,
+  "simple": 1,
+  "flow": 1
+ },
+ {
+  "id": "f1_pot_0_9_main",
+  "scene": "pot",
+  "state": true,
+  "frame": true,
+  "same_choices": true,
+  "simple": 1,
+  "flow": 1
+ },
+ {
+  "id": "f1_fry_0_0_main",
+  "scene": "fry",
+  "state": true,
+  "frame": true,
+  "same_choices": true,
+  "simple": 1,
+  "flow": 1
+ },
+ {
+  "id": "f1_fry_0_1_main",
+  "scene": "fry",
+  "state": true,
+  "frame": true,
+  "same_choices": true,
+  "simple": 1,
+  "flow": 1
+ },
+ {
+  "id": "f1_fry_0_2_main",
+  "scene": "fry",
+  "state": true,
+  "frame": true,
+  "same_choices": true,
+  "simple": 1,
+  "flow": 1
+ },
+ {
+  "id": "f1_fry_0_3_main",
+  "scene": "fry",
+  "state": true,
+  "frame": true,
+  "same_choices": true,
+  "simple": 1,
+  "flow": 1
+ },
+ {
+  "id": "f1_fry_0_4_main",
+  "scene": "fry",
+  "state": true,
+  "frame": true,
+  "same_choices": true,
+  "simple": 1,
+  "flow": 1
+ },
+ {
+  "id": "f1_fry_0_5_main",
+  "scene": "fry",
+  "state": true,
+  "frame": true,
+  "same_choices": true,
+  "simple": 1,
+  "flow": 1
+ },
+ {
+  "id": "f1_fry_0_6_main",
+  "scene": "fry",
+  "state": true,
+  "frame": true,
+  "same_choices": true,
+  "simple": 0,
+  "flow": 0
+ },
+ {
+  "id": "f1_fry_0_7_main",
+  "scene": "fry",
+  "state": true,
+  "frame": true,
+  "same_choices": true,
+  "simple": 1,
+  "flow": 1
+ },
+ {
+  "id": "f1_fry_0_8_main",
+  "scene": "fry",
+  "state": true,
+  "frame": true,
+  "same_choices": true,
+  "simple": 1,
+  "flow": 1
+ },
+ {
+  "id": "f1_fry_0_9_main",
+  "scene": "fry",
+  "state": true,
+  "frame": true,
+  "same_choices": true,
+  "simple": 1,
+  "flow": 1
+ },
+ {
+  "id": "f1_pot_0_10_main",
+  "scene": "pot",
+  "state": true,
+  "frame": true,
+  "same_choices": true,
+  "simple": 1,
+  "flow": 1
+ },
+ {
+  "id": "f1_pot_0_11_main",
+  "scene": "pot",
+  "state": true,
+  "frame": true,
+  "same_choices": true,
+  "simple": 1,
+  "flow": 1
+ },
+ {
+  "id": "f1_pot_0_12_main",
+  "scene": "pot",
+  "state": true,
+  "frame": true,
+  "same_choices": true,
+  "simple": 1,
+  "flow": 1
+ },
+ {
+  "id": "f1_pot_0_13_main",
+  "scene": "pot",
+  "state": true,
+  "frame": true,
+  "same_choices": true,
+  "simple": 1,
+  "flow": 1
+ },
+ {
+  "id": "f1_pot_0_14_main",
+  "scene": "pot",
+  "state": true,
+  "frame": true,
+  "same_choices": true,
+  "simple": 1,
+  "flow": 1
+ },
+ {
+  "id": "f1_pot_0_15_main",
+  "scene": "pot",
+  "state": true,
+  "frame": true,
+  "same_choices": true,
+  "simple": 1,
+  "flow": 1
+ },
+ {
+  "id": "f1_pot_0_16_main",
+  "scene": "pot",
+  "state": true,
+  "frame": true,
+  "same_choices": true,
+  "simple": 1,
+  "flow": 1
+ },
+ {
+  "id": "f1_pot_0_17_main",
+  "scene": "pot",
+  "state": true,
+  "frame": true,
+  "same_choices": true,
+  "simple": 1,
+  "flow": 1
+ },
+ {
+  "id": "f1_pot_0_18_main",
+  "scene": "pot",
+  "state": true,
+  "frame": true,
+  "same_choices": true,
+  "simple": 1,
+  "flow": 1
+ },
+ {
+  "id": "f1_pot_0_19_main",
+  "scene": "pot",
+  "state": true,
+  "frame": true,
+  "same_choices": true,
+  "simple": 1,
+  "flow": 1
+ },
+ {
+  "id": "f1_fry_0_10_main",
+  "scene": "fry",
+  "state": true,
+  "frame": true,
+  "same_choices": true,
+  "simple": 1,
+  "flow": 1
+ },
+ {
+  "id": "f1_fry_0_11_main",
+  "scene": "fry",
+  "state": true,
+  "frame": true,
+  "same_choices": true,
+  "simple": 1,
+  "flow": 1
+ },
+ {
+  "id": "f1_fry_0_12_main",
+  "scene": "fry",
+  "state": true,
+  "frame": true,
+  "same_choices": true,
+  "simple": 1,
+  "flow": 1
+ },
+ {
+  "id": "f1_fry_0_13_main",
+  "scene": "fry",
+  "state": true,
+  "frame": true,
+  "same_choices": true,
+  "simple": 1,
+  "flow": 1
+ },
+ {
+  "id": "f1_fry_0_14_main",
+  "scene": "fry",
+  "state": true,
+  "frame": true,
+  "same_choices": true,
+  "simple": 1,
+  "flow": 1
+ },
+ {
+  "id": "f1_fry_0_15_main",
+  "scene": "fry",
+  "state": true,
+  "frame": true,
+  "same_choices": true,
+  "simple": 1,
+  "flow": 1
+ },
+ {
+  "id": "f1_fry_0_16_main",
+  "scene": "fry",
+  "state": true,
+  "frame": true,
+  "same_choices": true,
+  "simple": 1,
+  "flow": 1
+ },
+ {
+  "id": "f1_fry_0_17_main",
+  "scene": "fry",
+  "state": true,
+  "frame": true,
+  "same_choices": true,
+  "simple": 1,
+  "flow": 1
+ },
+ {
+  "id": "f1_fry_0_18_main",
+  "scene": "fry",
+  "state": true,
+  "frame": true,
+  "same_choices": true,
+  "simple": 1,
+  "flow": 1
+ },
+ {
+  "id": "f1_fry_0_19_main",
+  "scene": "fry",
+  "state": true,
+  "frame": true,
+  "same_choices": true,
+  "simple": 1,
+  "flow": 1
+ },
+ {
+  "id": "f1_pot_0_20_main",
+  "scene": "pot",
+  "state": true,
+  "frame": true,
+  "same_choices": true,
+  "simple": 1,
+  "flow": 1
+ },
+ {
+  "id": "f1_pot_0_21_main",
+  "scene": "pot",
+  "state": true,
+  "frame": true,
+  "same_choices": true,
+  "simple": 1,
+  "flow": 1
+ },
+ {
+  "id": "f1_pot_0_22_main",
+  "scene": "pot",
+  "state": true,
+  "frame": true,
+  "same_choices": true,
+  "simple": 1,
+  "flow": 1
+ },
+ {
+  "id": "f1_pot_0_23_main",
+  "scene": "pot",
+  "state": true,
+  "frame": true,
+  "same_choices": true,
+  "simple": 1,
+  "flow": 1
+ },
+ {
+  "id": "f1_pot_0_24_main",
+  "scene": "pot",
+  "state": true,
+  "frame": true,
+  "same_choices": true,
+  "simple": 1,
+  "flow": 1
+ },
+ {
+  "id": "f1_pot_0_25_main",
+  "scene": "pot",
+  "state": true,
+  "frame": true,
+  "same_choices": true,
+  "simple": 1,
+  "flow": 1
+ },
+ {
+  "id": "f1_pot_0_26_main",
+  "scene": "pot",
+  "state": true,
+  "frame": true,
+  "same_choices": true,
+  "simple": 1,
+  "flow": 1
+ },
+ {
+  "id": "f1_pot_0_27_main",
+  "scene": "pot",
+  "state": true,
+  "frame": true,
+  "same_choices": true,
+  "simple": 1,
+  "flow": 1
+ },
+ {
+  "id": "f1_pot_0_28_main",
+  "scene": "pot",
+  "state": true,
+  "frame": true,
+  "same_choices": true,
+  "simple": 1,
+  "flow": 1
+ },
+ {
+  "id": "f1_pot_0_29_main",
+  "scene": "pot",
+  "state": true,
+  "frame": true,
+  "same_choices": true,
+  "simple": 1,
+  "flow": 1
+ },
+ {
+  "id": "f1_fry_0_20_main",
+  "scene": "fry",
+  "state": true,
+  "frame": true,
+  "same_choices": true,
+  "simple": 1,
+  "flow": 1
+ },
+ {
+  "id": "f1_fry_0_21_main",
+  "scene": "fry",
+  "state": true,
+  "frame": true,
+  "same_choices": true,
+  "simple": 1,
+  "flow": 1
+ },
+ {
+  "id": "f1_fry_0_22_main",
+  "scene": "fry",
+  "state": true,
+  "frame": true,
+  "same_choices": true,
+  "simple": 1,
+  "flow": 1
+ },
+ {
+  "id": "f1_fry_0_23_main",
+  "scene": "fry",
+  "state": true,
+  "frame": true,
+  "same_choices": true,
+  "simple": 1,
+  "flow": 1
+ },
+ {
+  "id": "f1_fry_0_24_main",
+  "scene": "fry",
+  "state": true,
+  "frame": true,
+  "same_choices": true,
+  "simple": 1,
+  "flow": 1
+ },
+ {
+  "id": "f1_fry_0_25_main",
+  "scene": "fry",
+  "state": true,
+  "frame": true,
+  "same_choices": true,
+  "simple": 1,
+  "flow": 1
+ },
+ {
+  "id": "f1_fry_0_26_main",
+  "scene": "fry",
+  "state": true,
+  "frame": true,
+  "same_choices": true,
+  "simple": 1,
+  "flow": 1
+ },
+ {
+  "id": "f1_fry_0_27_main",
+  "scene": "fry",
+  "state": true,
+  "frame": true,
+  "same_choices": true,
+  "simple": 1,
+  "flow": 1
+ },
+ {
+  "id": "f1_fry_0_28_main",
+  "scene": "fry",
+  "state": true,
+  "frame": true,
+  "same_choices": true,
+  "simple": 1,
+  "flow": 1
+ },
+ {
+  "id": "f1_fry_0_29_main",
+  "scene": "fry",
+  "state": true,
+  "frame": true,
+  "same_choices": true,
+  "simple": 1,
+  "flow": 1
+ },
+ {
+  "id": "f1_pot_0_30_main",
+  "scene": "pot",
+  "state": true,
+  "frame": true,
+  "same_choices": true,
+  "simple": 1,
+  "flow": 1
+ },
+ {
+  "id": "f1_pot_0_31_main",
+  "scene": "pot",
+  "state": true,
+  "frame": true,
+  "same_choices": true,
+  "simple": 1,
+  "flow": 1
+ },
+ {
+  "id": "f1_pot_0_32_main",
+  "scene": "pot",
+  "state": true,
+  "frame": true,
+  "same_choices": true,
+  "simple": 1,
+  "flow": 1
+ },
+ {
+  "id": "f1_pot_0_33_main",
+  "scene": "pot",
+  "state": true,
+  "frame": true,
+  "same_choices": true,
+  "simple": 1,
+  "flow": 1
+ },
+ {
+  "id": "f1_pot_0_34_main",
+  "scene": "pot",
+  "state": true,
+  "frame": true,
+  "same_choices": true,
+  "simple": 1,
+  "flow": 1
+ },
+ {
+  "id": "f1_pot_0_35_main",
+  "scene": "pot",
+  "state": true,
+  "frame": true,
+  "same_choices": true,
+  "simple": 1,
+  "flow": 1
+ },
+ {
+  "id": "f1_pot_0_36_main",
+  "scene": "pot",
+  "state": true,
+  "frame": true,
+  "same_choices": true,
+  "simple": 1,
+  "flow": 1
+ },
+ {
+  "id": "f1_pot_0_37_main",
+  "scene": "pot",
+  "state": true,
+  "frame": true,
+  "same_choices": true,
+  "simple": 0,
+  "flow": 0
+ },
+ {
+  "id": "f1_pot_0_38_main",
+  "scene": "pot",
+  "state": true,
+  "frame": true,
+  "same_choices": true,
+  "simple": 1,
+  "flow": 1
+ },
+ {
+  "id": "f1_pot_0_39_main",
+  "scene": "pot",
+  "state": true,
+  "frame": true,
+  "same_choices": true,
+  "simple": 0,
+  "flow": 0
+ },
+ {
+  "id": "f1_fry_0_30_main",
+  "scene": "fry",
+  "state": true,
+  "frame": true,
+  "same_choices": true,
+  "simple": 1,
+  "flow": 1
+ },
+ {
+  "id": "f1_fry_0_31_main",
+  "scene": "fry",
+  "state": true,
+  "frame": true,
+  "same_choices": true,
+  "simple": 1,
+  "flow": 1
+ },
+ {
+  "id": "f1_fry_0_32_main",
+  "scene": "fry",
+  "state": true,
+  "frame": true,
+  "same_choices": true,
+  "simple": 1,
+  "flow": 1
+ },
+ {
+  "id": "f1_fry_0_33_main",
+  "scene": "fry",
+  "state": true,
+  "frame": true,
+  "same_choices": true,
+  "simple": 1,
+  "flow": 1
+ },
+ {
+  "id": "f1_fry_0_34_main",
+  "scene": "fry",
+  "state": true,
+  "frame": true,
+  "same_choices": true,
+  "simple": 1,
+  "flow": 1
+ },
+ {
+  "id": "f1_fry_0_35_main",
+  "scene": "fry",
+  "state": true,
+  "frame": true,
+  "same_choices": true,
+  "simple": 1,
+  "flow": 1
+ },
+ {
+  "id": "f1_fry_0_36_main",
+  "scene": "fry",
+  "state": true,
+  "frame": true,
+  "same_choices": true,
+  "simple": 1,
+  "flow": 1
+ },
+ {
+  "id": "f1_fry_0_37_main",
+  "scene": "fry",
+  "state": true,
+  "frame": true,
+  "same_choices": true,
+  "simple": 1,
+  "flow": 1
+ },
+ {
+  "id": "f1_fry_0_38_main",
+  "scene": "fry",
+  "state": true,
+  "frame": true,
+  "same_choices": true,
+  "simple": 1,
+  "flow": 1
+ },
+ {
+  "id": "f1_fry_0_39_main",
+  "scene": "fry",
+  "state": true,
+  "frame": true,
+  "same_choices": true,
+  "simple": 1,
+  "flow": 1
+ },
+ {
+  "id": "f1_pot_0_40_main",
+  "scene": "pot",
+  "state": true,
+  "frame": true,
+  "same_choices": true,
+  "simple": 1,
+  "flow": 1
+ },
+ {
+  "id": "f1_pot_0_41_main",
+  "scene": "pot",
+  "state": true,
+  "frame": true,
+  "same_choices": true,
+  "simple": 0,
+  "flow": 0
+ },
+ {
+  "id": "f1_pot_0_42_main",
+  "scene": "pot",
+  "state": true,
+  "frame": true,
+  "same_choices": true,
+  "simple": 1,
+  "flow": 1
+ },
+ {
+  "id": "f1_pot_0_43_main",
+  "scene": "pot",
+  "state": true,
+  "frame": true,
+  "same_choices": true,
+  "simple": 1,
+  "flow": 1
+ },
+ {
+  "id": "f1_pot_0_44_main",
+  "scene": "pot",
+  "state": true,
+  "frame": true,
+  "same_choices": true,
+  "simple": 1,
+  "flow": 1
+ },
+ {
+  "id": "f1_pot_0_45_main",
+  "scene": "pot",
+  "state": true,
+  "frame": true,
+  "same_choices": true,
+  "simple": 1,
+  "flow": 1
+ },
+ {
+  "id": "f1_pot_0_46_main",
+  "scene": "pot",
+  "state": true,
+  "frame": true,
+  "same_choices": true,
+  "simple": 1,
+  "flow": 1
+ },
+ {
+  "id": "f1_pot_0_47_main",
+  "scene": "pot",
+  "state": true,
+  "frame": true,
+  "same_choices": true,
+  "simple": 1,
+  "flow": 1
+ },
+ {
+  "id": "f1_pot_0_48_main",
+  "scene": "pot",
+  "state": true,
+  "frame": true,
+  "same_choices": true,
+  "simple": 1,
+  "flow": 1
+ },
+ {
+  "id": "f1_pot_0_49_main",
+  "scene": "pot",
+  "state": true,
+  "frame": true,
+  "same_choices": true,
+  "simple": 1,
+  "flow": 1
+ },
+ {
+  "id": "f1_fry_0_40_main",
+  "scene": "fry",
+  "state": true,
+  "frame": true,
+  "same_choices": true,
+  "simple": 1,
+  "flow": 1
+ },
+ {
+  "id": "f1_fry_0_41_main",
+  "scene": "fry",
+  "state": true,
+  "frame": true,
+  "same_choices": true,
+  "simple": 1,
+  "flow": 1
+ },
+ {
+  "id": "f1_fry_0_42_main",
+  "scene": "fry",
+  "state": true,
+  "frame": true,
+  "same_choices": true,
+  "simple": 1,
+  "flow": 1
+ },
+ {
+  "id": "f1_fry_0_43_main",
+  "scene": "fry",
+  "state": true,
+  "frame": true,
+  "same_choices": true,
+  "simple": 1,
+  "flow": 1
+ },
+ {
+  "id": "f1_fry_0_44_main",
+  "scene": "fry",
+  "state": true,
+  "frame": true,
+  "same_choices": true,
+  "simple": 1,
+  "flow": 1
+ },
+ {
+  "id": "f1_fry_0_45_main",
+  "scene": "fry",
+  "state": true,
+  "frame": true,
+  "same_choices": true,
+  "simple": 1,
+  "flow": 1
+ },
+ {
+  "id": "f1_fry_0_46_main",
+  "scene": "fry",
+  "state": true,
+  "frame": true,
+  "same_choices": true,
+  "simple": 1,
+  "flow": 1
+ },
+ {
+  "id": "f1_fry_0_47_main",
+  "scene": "fry",
+  "state": true,
+  "frame": true,
+  "same_choices": true,
+  "simple": 0,
+  "flow": 0
+ },
+ {
+  "id": "f1_fry_0_48_main",
+  "scene": "fry",
+  "state": true,
+  "frame": true,
+  "same_choices": true,
+  "simple": 1,
+  "flow": 1
+ },
+ {
+  "id": "f1_fry_0_49_main",
+  "scene": "fry",
+  "state": true,
+  "frame": true,
+  "same_choices": true,
+  "simple": 1,
+  "flow": 1
+ }
+]

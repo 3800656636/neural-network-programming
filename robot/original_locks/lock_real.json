@@ -1,0 +1,11 @@
+{
+ "model/droid_ep.json": "012a8825a76b14b92989c93e0e1e4453b614194dd6a881562a2a69466c93e9b8",
+ "model/droid_wrist.json": "508e906c8f81a29915d2dc4a35694085de22020715b72e6a2157d6f9080a23ad",
+ "windows.py": "b426a4f3800d32c9bee84aeea3b0e462507201aad4ddb7ff7dcbe1cef45b8917",
+ "real_bind.py": "d091964fc49adb29284a5fa68bb516173893f8f244d03bd979a643bec4b2d483",
+ "plan/episodes_test.json": "b25ad77dd33eed3aeb171afe5f92aa5ae7196ebafff32d302675a1da1c7cbc31",
+ "plan/real.md": "c90f5870cf4d44be3a36d46d01b73bf986cf8daa79c2de946629bf4de14db516",
+ "record/real_output_ep.json": "e0cb0b408b631ee943547c75d09f928d40bd5cfad9b100f3c02df695c3b32ea3",
+ "record/real_output_wrist.json": "374e3bacf54db8cffb4562707989d166aa14c783f0d188cd347e7526e76c4da5",
+ "../lab/memory/C.pt": "54c779d5fb9ca90aa13c2895a8fcd6f5956926913ef807f1d887ae99736616ee"
+}

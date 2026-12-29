@@ -1,0 +1,56 @@
+{
+  "input": {
+    "addresses": [
+      "-1/return_norm_0_global",
+      "-1/lag1_1_max_norm"
+    ],
+    "threshold": [
+      -0.4573424756526946,
+      2.078809181849162
+    ],
+    "sign": [
+      -1,
+      1
+    ],
+    "cal_correlation": [
+      0.9654920697212219,
+      0.9890713095664978
+    ]
+  },
+  "trained": {
+    "addresses": [
+      "2/return_norm_0_global",
+      "4/lag1_1_max_norm"
+    ],
+    "threshold": [
+      -0.4558485050996139,
+      1.712640643119812
+    ],
+    "sign": [
+      -1,
+      1
+    ],
+    "cal_correlation": [
+      0.965426504611969,
+      0.8121408224105835
+    ]
+  },
+  "untrained": {
+    "addresses": [
+      "2/return_norm_0_global",
+      "1/lag1_1_max_norm"
+    ],
+    "threshold": [
+      -0.46426366766293836,
+      1.9709899028142295
+    ],
+    "sign": [
+      -1,
+      1
+    ],
+    "cal_correlation": [
+      0.9652321338653564,
+      0.9463846683502197
+    ]
+  }
+}

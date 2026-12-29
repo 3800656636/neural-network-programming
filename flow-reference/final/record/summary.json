@@ -1,0 +1,22 @@
+{
+ "native": {
+  "n": 100,
+  "simple": 94,
+  "flow": 94,
+  "state": 100,
+  "frame": 100,
+  "same_choices": 100,
+  "wins": 0,
+  "losses": 0
+ },
+ "plus": {
+  "n": 313,
+  "simple": 242,
+  "flow": 241,
+  "state": 313,
+  "frame": 310,
+  "same_choices": 309,
+  "wins": 2,
+  "losses": 1
+ }
+}

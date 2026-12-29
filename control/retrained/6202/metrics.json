@@ -1,0 +1,133 @@
+{
+  "seed": 6202,
+  "clusters": 30,
+  "purity": 1.0,
+  "translation": [
+    {
+      "mode": "clean",
+      "n": 64,
+      "queries": 1976,
+      "max": 33,
+      "right": 64,
+      "wrong": 0,
+      "rejected": 0,
+      "timeout": 0
+    },
+    {
+      "mode": "random40",
+      "n": 64,
+      "queries": 2560,
+      "max": 40,
+      "right": 28,
+      "wrong": 0,
+      "rejected": 36,
+      "timeout": 0
+    },
+    {
+      "mode": "diag40",
+      "n": 64,
+      "queries": 2560,
+      "max": 40,
+      "right": 58,
+      "wrong": 0,
+      "rejected": 6,
+      "timeout": 0
+    },
+    {
+      "mode": "random88",
+      "n": 64,
+      "queries": 5632,
+      "max": 88,
+      "right": 64,
+      "wrong": 0,
+      "rejected": 0,
+      "timeout": 0
+    },
+    {
+      "mode": "copy",
+      "n": 64,
+      "queries": 1976,
+      "max": 33,
+      "right": 0,
+      "wrong": 0,
+      "rejected": 64,
+      "timeout": 0
+    },
+    {
+      "mode": "near",
+      "n": 64,
+      "queries": 1993,
+      "max": 34,
+      "right": 64,
+      "wrong": 0,
+      "rejected": 0,
+      "timeout": 0
+    }
+  ],
+  "execution": [
+    {
+      "mode": "main",
+      "total": 115200,
+      "items": 115200,
+      "programs": 128,
+      "max_error": 0.0019674359966531697,
+      "mae": 0.0007675894391530453
+    },
+    {
+      "mode": "noA",
+      "total": 115200,
+      "items": 0,
+      "programs": 0,
+      "max_error": 2.514310928307685,
+      "mae": 1.0433561861742706
+    },
+    {
+      "mode": "noB",
+      "total": 115200,
+      "items": 0,
+      "programs": 0,
+      "max_error": 2.3681697408107207,
+      "mae": 1.5013888742196504
+    },
+    {
+      "mode": "toggle",
+      "total": 115200,
+      "items": 0,
+      "programs": 0,
+      "max_error": 4.6003480184409264,
+      "mae": 2.0862685056690986
+    },
+    {
+      "mode": "weak",
+      "total": 115200,
+      "items": 452,
+      "programs": 0,
+      "max_error": 4.133887725999627,
+      "mae": 1.221503291045524
+    },
+    {
+      "mode": "twice",
+      "total": 115200,
+      "items": 115200,
+      "programs": 128,
+      "max_error": 0.0010918212283000555,
+      "mae": 0.0007641050091478604
+    },
+    {
+      "mode": "half",
+      "total": 115200,
+      "items": 115200,
+      "programs": 128,
+      "max_error": 0.0019063488094432637,
+      "mae": 0.0007886395497061414
+    },
+    {
+      "mode": "int8",
+      "total": 115200,
+      "items": 110715,
+      "programs": 15,
+      "max_error": 1.5799611957267707,
+      "mae": 0.018152130023596093
+    }
+  ]
+}

@@ -1,0 +1,121 @@
+{
+  "protocol": "Controlled synthetic hinge dynamics, structured numeric state inputs, normalized corner trajectories. Signed terminal displacement prior. No tip/contact labels in training. No image observations. Split is IID by body. Grid monotonicity is empirical only.",
+  "seed": 90436,
+  "device": "cuda",
+  "n_train": 49152,
+  "n_cal": 4096,
+  "n_bodies": 384,
+  "pairs_with_different_truth": 164,
+  "site": 19,
+  "losses": [
+    0.0032398877665400505,
+    0.0013101939111948013,
+    0.0031589684076607227,
+    0.0007206930895335972,
+    0.0004714577808044851,
+    0.000997583963908255,
+    0.0002950068155769259,
+    0.00027218673494644463
+  ],
+  "forecast_parameters": 164340,
+  "isolated_parameters": 6785,
+  "isolation_max_abs_error": 9.238719940185547e-07,
+  "standalone_disagreements": 0,
+  "forecast_mse": 0.000705114915035665,
+  "swapped_mse": 0.07580869644880295,
+  "wrong_site_mse": 0.04256279021501541,
+  "swapped_decision_count": 768,
+  "wrong_site_decision_count": 0,
+  "valid_oracle_brackets": 384,
+  "reference_nonmonotonic": 0,
+  "oracle_resolution_max_N": 0.03829048247744856,
+  "doubled_time_resolution_flip_fraction": 0.0,
+  "collision_via_position_forecast": {
+    "count": 768,
+    "positives": 374,
+    "correct": 760,
+    "accuracy": 0.9895833333333334,
+    "tp": 366,
+    "tn": 394,
+    "balanced_accuracy": 0.9893048128342246
+  },
+  "methods": {
+    "native": {
+      "counterfactual": {
+        "count": 768,
+        "positives": 342,
+        "correct": 767,
+        "accuracy": 0.9986979166666666,
+        "tp": 341,
+        "tn": 426,
+        "balanced_accuracy": 0.9985380116959064
+      },
+      "both_correct": 383,
+      "both_correct_where_truth_changes": 164,
+      "monotonicity_failures": 0,
+      "unbracketed": 0,
+      "usable": 384,
+      "within_10pct_over_all_valid": 1.0,
+      "mae_newtons_usable": 0.07702790047352269,
+      "median_relative_error_usable": 0.005798850221347762
+    },
+    "forecast": {
+      "counterfactual": {
+        "count": 768,
+        "positives": 342,
+        "correct": 768,
+        "accuracy": 1.0,
+        "tp": 342,
+        "tn": 426,
+        "balanced_accuracy": 1.0
+      },
+      "both_correct": 384,
+      "both_correct_where_truth_changes": 164,
+      "monotonicity_failures": 0,
+      "unbracketed": 0,
+      "usable": 384,
+      "within_10pct_over_all_valid": 1.0,
+      "mae_newtons_usable": 0.06827515674956004,
+      "median_relative_error_usable": 0.004940126845891707
+    },
+    "static": {
+      "counterfactual": {
+        "count": 768,
+        "positives": 342,
+        "correct": 591,
+        "accuracy": 0.76953125,
+        "tp": 342,
+        "tn": 249,
+        "balanced_accuracy": 0.7922535211267605
+      },
+      "both_correct": 233,
+      "both_correct_where_truth_changes": 102,
+      "monotonicity_failures": 0,
+      "unbracketed": 0,
+      "usable": 384,
+      "within_10pct_over_all_valid": 0.0026041666666666665,
+      "mae_newtons_usable": 4.830920835612384,
+      "median_relative_error_usable": 0.4380717465213277
+    },
+    "impulse": {
+      "counterfactual": {
+        "count": 768,
+        "positives": 342,
+        "correct": 721,
+        "accuracy": 0.9388020833333334,
+        "tp": 295,
+        "tn": 426,
+        "balanced_accuracy": 0.9312865497076024
+      },
+      "both_correct": 339,
+      "both_correct_where_truth_changes": 143,
+      "monotonicity_failures": 0,
+      "unbracketed": 0,
+      "usable": 384,
+      "within_10pct_over_all_valid": 0.19270833333333334,
+      "mae_newtons_usable": 1.5536394825905544,
+      "median_relative_error_usable": 0.20005095473074447
+    }
+  },
+  "runtime_seconds": 14.03
+}

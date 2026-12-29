@@ -1,0 +1,38 @@
+{
+ "lock": "1268ca1f80ebe66476db9716cdbee0eab64db0b5297791acf95544e7e43456ba",
+ "cases": [
+  {
+   "scene": "pot",
+   "variant": "main",
+   "seconds": 10.012060165405273,
+   "steps": 429,
+   "first": "78fb18fb7c5089ec05749a78b28e3e1bbb5a418e16c7754bc82cd6f12759105e",
+   "state": "9ae67aa7e7dd9987ecd1f2930e2b061fb66a414dd94e4b575417356a556cbd90"
+  },
+  {
+   "scene": "pot",
+   "variant": "raw",
+   "seconds": 5.473698139190674,
+   "steps": 433,
+   "first": "78fb18fb7c5089ec05749a78b28e3e1bbb5a418e16c7754bc82cd6f12759105e",
+   "state": "9ae67aa7e7dd9987ecd1f2930e2b061fb66a414dd94e4b575417356a556cbd90"
+  },
+  {
+   "scene": "k4",
+   "variant": "main",
+   "seconds": 8.807581901550293,
+   "steps": 457,
+   "first": "71281002863a44cdcc2938e7e96e0cd0862b7b05dacd1f8ba250f6a28c81e271",
+   "state": "ea2ad0a67ceabe915bc4744e8231bf7fe71bddb74ff8c67eae6c821ff82078a4"
+  },
+  {
+   "scene": "k4",
+   "variant": "raw",
+   "seconds": 6.453459978103638,
+   "steps": 458,
+   "first": "71281002863a44cdcc2938e7e96e0cd0862b7b05dacd1f8ba250f6a28c81e271",
+   "state": "ea2ad0a67ceabe915bc4744e8231bf7fe71bddb74ff8c67eae6c821ff82078a4"
+  }
+ ],
+ "median": 7.630520939826965
+}

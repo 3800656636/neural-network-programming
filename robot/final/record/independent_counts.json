@@ -1,0 +1,215 @@
+{
+  "main": {
+    "official": {
+      "n": 313,
+      "success": {
+        "main": 242,
+        "raw": 143,
+        "wrist": 266,
+        "misplaced": 143,
+        "fixed": 286
+      },
+      "versus_raw": {
+        "n": 313,
+        "won": 104,
+        "lost": 5,
+        "net": 99,
+        "exact": 3.778133811389131e-25
+      },
+      "matched": {
+        "n": 264,
+        "previous": 264,
+        "raw": 114,
+        "main": 206,
+        "broken": 150,
+        "rescued": 96,
+        "hurt": 4
+      },
+      "by": {
+        "light": {
+          "n": 91,
+          "main": 84,
+          "raw": 59,
+          "wrist": 85,
+          "misplaced": 60,
+          "fixed": 91
+        },
+        "view": {
+          "n": 95,
+          "main": 70,
+          "raw": 9,
+          "wrist": 93,
+          "misplaced": 9,
+          "fixed": 93
+        },
+        "add": {
+          "n": 26,
+          "main": 18,
+          "raw": 14,
+          "wrist": 18,
+          "misplaced": 14,
+          "fixed": 13
+        },
+        "background": {
+          "n": 78,
+          "main": 52,
+          "raw": 46,
+          "wrist": 53,
+          "misplaced": 46,
+          "fixed": 76
+        },
+        "layout": {
+          "n": 23,
+          "main": 18,
+          "raw": 15,
+          "wrist": 17,
+          "misplaced": 14,
+          "fixed": 13
+        }
+      }
+    },
+    "clean": {
+      "n": 100,
+      "success": {
+        "main": 91,
+        "raw": 96,
+        "wrist": 89,
+        "misplaced": 95,
+        "fixed": 87
+      },
+      "versus_raw": {
+        "n": 100,
+        "won": 4,
+        "lost": 9,
+        "net": -5,
+        "exact": 0.266845703125
+      }
+    },
+    "f1": {
+      "n": 100,
+      "success": {
+        "main": 94,
+        "raw": 87,
+        "wrist": 94,
+        "misplaced": 90,
+        "fixed": 85,
+        "off": 0,
+        "badcmd": 0,
+        "direct": 94,
+        "swap": 0,
+        "reverse": 0,
+        "direct_fixed": 85
+      },
+      "versus_raw": {
+        "n": 100,
+        "won": 9,
+        "lost": 2,
+        "net": 7,
+        "exact": 0.0654296875
+      }
+    },
+    "repeat": {
+      "n": 264,
+      "success": {
+        "main": 216,
+        "raw": 159
+      },
+      "versus_raw": {
+        "n": 264,
+        "won": 77,
+        "lost": 20,
+        "net": 57,
+        "exact": 4.5907600832581945e-09
+      },
+      "matched": {
+        "n": 264,
+        "previous": 256,
+        "raw": 159,
+        "main": 216,
+        "broken": 100,
+        "rescued": 73,
+        "hurt": 20
+      },
+      "by": {
+        "light": {
+          "n": 91,
+          "main": 77,
+          "raw": 70
+        },
+        "view": {
+          "n": 95,
+          "main": 82,
+          "raw": 35
+        },
+        "background": {
+          "n": 78,
+          "main": 57,
+          "raw": 54
+        }
+      }
+    },
+    "supp": {
+      "n": 160,
+      "success": {
+        "main": 121,
+        "raw": 105,
+        "wrist": 121,
+        "misplaced": 102,
+        "fixed": 136
+      },
+      "versus_raw": {
+        "n": 160,
+        "won": 39,
+        "lost": 23,
+        "net": 16,
+        "exact": 0.05589722669971113
+      },
+      "matched": {
+        "n": 160,
+        "previous": 154,
+        "raw": 105,
+        "main": 121,
+        "broken": 51,
+        "rescued": 38,
+        "hurt": 23
+      },
+      "by": {
+        "appearance": {
+          "n": 80,
+          "main": 65,
+          "raw": 73,
+          "wrist": 65,
+          "misplaced": 72,
+          "fixed": 69
+        },
+        "multi": {
+          "n": 80,
+          "main": 56,
+          "raw": 32,
+          "wrist": 56,
+          "misplaced": 30,
+          "fixed": 67
+        }
+      }
+    }
+  },
+  "loop": {
+    "main": 114,
+    "reverse": 33,
+    "exchange": 87,
+    "exchange_flipped": 61,
+    "remote": 114,
+    "remote_flipped": 0,
+    "never": 65,
+    "always": 82,
+    "opening": 111
+  },
+  "basket": {
+    "single": 16,
+    "pair_write": 47,
+    "pair_wrong": 0,
+    "pair_off": 0,
+    "pair_direct": 47,
+    "order": 58
+  }
+}

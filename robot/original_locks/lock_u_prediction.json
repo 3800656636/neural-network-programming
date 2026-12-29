@@ -1,0 +1,10 @@
+{
+ "final/data/droid3/holdout.npz": "b921f5fcb1344a6534f159357331e9153f95b0f6793c83c44dcd844bfaebb58d",
+ "final/model/u.pt": "4d004382b7b0bf4572470b542a5d00b3acddaba423d083504780be1a53793ddd",
+ "final/model/u_reference.pt": "c9591026bc055e385f2225e0ce90552045bbfef8fafe63db84ef4ef3d51bc747",
+ "final/model/u_rule.json": "fec1b4c0159fe79048de7f433c3fb62296d67e8937da1e04f27c6900b07a8d91",
+ "final/plan/lock_u_method.json": "12429c108e1425d58bb738871f355f7d3419675b601a70ea998aadc512568ab3",
+ "final/record/u_forecast.json": "bf2e2be7b3aa5ffc80f40234e0b390d6ea43f9ca8de8c0514858e94941fc7f64",
+ "final/record/u_holdout.json": "0d220bbfb21f8c8f7c2e9a0f0b57e29396e72abb6ecbbd5870a67958525b7884",
+ "final/record/u_training.json": "d474781d8b69cedcdf2a685e48f0627dc3689fe335849c0253114c3c6ff27275"
+}

@@ -1,0 +1,24 @@
+{
+ "medians": [
+  0.32820039987564087,
+  0.2233424186706543
+ ],
+ "gap": [
+  -0.14170703291893005,
+  -0.08758940920233727
+ ],
+ "sign": -1,
+ "originally_named": "held_when_positive",
+ "calibrated_sign": -1,
+ "rule": {
+  "at": [
+   91
+  ],
+  "center": 0.5173396611557639,
+  "sign": 1,
+  "scale": 0.4693336745104779,
+  "effect": 14.637857201743726
+ },
+ "primary": "native_gate_fixed_half",
+ "secondary": "release_shift"
+}
