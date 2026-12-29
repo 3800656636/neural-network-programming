@@ -4,7 +4,9 @@
 
 本仓库收录论文实验代码、数值记录与自训练权重。通用编程协议、编译器、运行时与 SDK 单独维护在 [NFunc](https://github.com/3800656636/NFunc)。
 
-**[打开实验主页 · 播放 LIBERO 轨迹、查询试次和复核结果](https://3800656636.github.io/neural-network-programming/)**
+**[中文实验主页](https://3800656636.github.io/neural-network-programming/) · [English explorer](https://3800656636.github.io/neural-network-programming/en/)**
+
+[命题簇图谱](https://3800656636.github.io/neural-network-programming/#clusters)展示 50 条测试轨迹中每个观测窗的五轮簇归属。[双球实验](https://3800656636.github.io/neural-network-programming/#motion)可切换输入状态、程序与干预方式。运行 `python tools/export_motion.py` 可从已发布的冻结权重重新生成双球回放数据。
 
 ## 从 CPU 复核开始
 

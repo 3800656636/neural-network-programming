@@ -3,13 +3,13 @@
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>神经网络编程 · 实验室 | Neural Network Programming</title>
 <meta name="description" content="回放持物判断与抓取重试，比较冻结网络在不同场景中的行为，查阅论文的逐次实验数据。">
-<meta name="theme-color" content="#f7f8f4"><link rel="stylesheet" href="./style.css">
+<meta name="theme-color" content="#f7f8f4"><link rel="stylesheet" href="./style.css?v=3">
 </head><body>
 <header><div class="bar wrap"><a class="brand" href="#top"><svg width="34" height="34" viewBox="0 0 34 34" fill="none" aria-hidden="true"><rect width="34" height="34" rx="9" fill="#192b28"/><path d="M8 24V10l18 14V10" stroke="#c6f684" stroke-width="3"/><circle fill="white" cx="8" cy="24" r="2.6"/><circle fill="white" cx="26" cy="10" r="2.6"/></svg>Neural Network Programming</a>
-<nav><a href="#replay">动画回放</a><a href="#archive">实验数据</a><a href="https://github.com/3800656636/NFunc">NFunc ↗</a><a class="repo" href="https://github.com/3800656636/neural-network-programming">GitHub ↗</a></nav></div></header>
+<nav><a href="#replay">动画回放</a><a href="#clusters">命题簇</a><a href="#motion">双球实验</a><a href="#archive">数据</a><a href="https://github.com/3800656636/NFunc">NFunc ↗</a><a class="repo" href="https://github.com/3800656636/neural-network-programming">GitHub ↗</a><a class="language" hreflang="en" href="en/">English</a></nav></div></header>
 <main id="top" class="wrap">
 <section id="replay">
-<div class="intro"><div><div class="eyebrow"><b></b> RESEARCH EXPLORER &nbsp; / &nbsp; 02</div><h1>神经网络编程</h1><h2>跨越架构与模态边界</h2></div>
+<div class="intro"><div><div class="eyebrow"><b></b> RESEARCH EXPLORER &nbsp; / &nbsp; LIBERO</div><h1>神经网络编程</h1><h2>跨越架构与模态边界</h2></div>
 <p>从训练完成的网络里提取一个判断，将它写进程序。机械臂第一次抓空后，能否发现失败，再试一次？</p></div>
 <div class="stage">
 <div class="player">
@@ -25,6 +25,44 @@
 <div id="strip"></div>
 <p class="fine">按记录中的动作序列在 LIBERO 中重新渲染。拖动进度条可按仿真步数对照，两条轨迹中的较短一条会停在末帧。画面按采样步更新，播放速度不代表实际用时。回放为选例，完整成败记录可在下方查询。</p>
 </section>
+<section class="lab" id="clusters">
+ <div class="eyebrow"><b></b> PROPOSITION ATLAS</div>
+ <div class="titleRow"><h2>模型在看什么？</h2><a class="filelink" href="https://github.com/3800656636/neural-network-programming/blob/paper-v2/work/phase1/runs/tree/profiles.json">原始读出记录 ↗</a></div>
+ <p class="lede">把网络在每轮计算中生成的中间向量按相似性分组，就得到了命题簇。选择一种判断，看看哪些位置属于该簇，它们的数量又如何随任务变化。</p>
+ <div id="concepts" class="switches"></div>
+ <div class="atlas">
+  <div class="mapPanel"><div class="spread"><strong id="clusterID"></strong><label>轨迹 <select id="episode"></select></label></div>
+   <div class="maps" id="maps"></div>
+   <div class="spread mapline"><span id="sum"></span><span id="truth"></span></div>
+   <svg id="trace" role="img" aria-label="每个时间窗中该簇的命题数与仿真状态" viewBox="0 0 650 142" preserveAspectRatio="none"></svg>
+   <div class="legend"><span>簇内命题数</span><span id="legendTruth"></span></div>
+   <div class="timeline"><button id="doTrace" aria-label="播放或暂停轨迹">▶</button><input id="window" type="range" aria-label="选择观测窗" min="0" value="0"><output id="stamp"></output></div>
+  </div>
+  <aside><div class="smallTag" id="conceptPath"></div><h3 id="conceptTitle"></h3><p id="conceptText"></p><div class="scoreline"><span id="goldScore"></span><small id="interval"></small></div>
+    <p id="curveHelp"></p><div class="episodeLabel">50 条测试轨迹 · 点选色格切换</div><div id="tiles"></div>
+    <div class="spread tileScale"><span>低</span><span id="epScore"></span><span>高</span></div>
+  </aside>
+ </div>
+ <p class="fine">每个方格代表一个内部命题位置，亮色表示归入所选簇。每个观测窗有 5 轮 × 144 个位置，最后一个动作输入置零。簇按训练数据选定，分数为组合任务上逐轨迹指标的平均值。它衡量可读出的关联，单凭该分数无法确定因果作用。</p>
+</section>
+<section class="lab" id="motion">
+ <div class="eyebrow"><b></b> CONTROLLED EXPERIMENT &nbsp; / &nbsp; 30 STATES</div>
+ <div class="titleRow"><h2>两颗球，一条条件程序</h2><a class="filelink" href="https://github.com/3800656636/neural-network-programming/blob/main/tools/export_motion.py">复现代码 ↗</a></div>
+ <p class="lede">甲球的运动状态决定使用哪张规则表，乙球的状态决定查表的哪一行。程序据此给出甲球的新速度和方向。试着只改一个输入，或者遮住一颗球的命题。</p>
+ <div class="motionTop"><label>模型种子 <select id="seed"></select></label><label>测试程序 <select id="program"></select></label><button id="another">换一组输入 ↻</button><a id="vocab" class="filelink" href="" target="_blank" rel="noopener">30 个簇的词典 ↗</a></div>
+ <div class="motionBody">
+  <div class="field">
+    <div class="phead"><span><i></i> 冻结模型 · 速度向量回放</span><button id="playBall">暂停</button></div>
+    <div class="ballstrip" id="balls"></div>
+    <div class="playKey"><span>输入运动</span><span>目标</span><span>模型输出</span></div>
+    <div id="flowText"></div>
+  </div>
+  <div class="experiment"><div id="ballControls"></div><div class="smallTag">执行方式</div><div class="switches" id="modes"></div>
+   <div class="ballStats"><div><small>12 维误差</small><strong id="ballError"></strong></div><div><small>当前程序通过</small><strong id="caseScore"></strong></div><span id="verdict"></span></div>
+  </div>
+ </div>
+ <p class="fine">用 8 个冻结模型各自前 8 条测试程序的输出绘制。每条程序覆盖 30 × 30 种输入组合。小球以共同起点示意速度，不模拟碰撞。输出由 12 维观测空间投影到二维，按原始 12 维欧氏误差 ≤ 0.10 判定通过。完整实验每个模型含 128 条程序。</p>
+</section>
 <section id="archive"><div class="eyebrow"><b></b> EXPERIMENT ARCHIVE</div><div class="titleRow"><h2>逐次实验记录</h2><span id="count"></span></div>
 <div id="sets"></div><div class="analysis"><div><h3 id="chartTitle"></h3><p id="detail"></p><a id="source">原始数据 ↗</a></div><div id="chart"></div></div>
 <div class="tools"><label><span>分组</span><select id="group"></select></label><label><span>条件</span><select id="condition"></select></label><input id="search" type="search" placeholder="搜索编号或关键词" aria-label="搜索编号或关键词"><button id="csv">下载 CSV ↓</button></div>
@@ -32,4 +70,4 @@
 <div class="pager"><span id="pageInfo"></span><div><button id="back">上一页</button><button id="more">下一页</button></div></div>
 </section>
 <footer><span>Neural Network Programming &nbsp; / &nbsp; MIT</span><a href="https://github.com/3800656636/neural-network-programming/releases/tag/paper-v2">权重与复现材料 ↗</a><a href="#top">回到顶部 ↑</a></footer></main>
-<script src="frames.js"></script><script src="data.js"></script><script src="app.js"></script></body></html>
+<script src="frames.js"></script><script src="data.js?v=3"></script><script src="app.js?v=3"></script><script src="clusters.js?v=3"></script><script src="explore.js?v=3"></script></body></html>
